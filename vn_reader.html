@@ -16,7 +16,7 @@
   <script>
 // 讀者進場時，先啟動指定首景的請求。頁面其餘內容可繼續下載。
 const openReaderScene=(()=>{
- const urls=[["破詛者宣言",[[0,"images/bg_area_city_night.webp"],[4,"images/bg_veil_broadcast.webp"],[17,"images/bg_secret_archive.webp"],[23,"images/bg_veil_broadcast.webp"],[42,"images/bg_fund_transfer.webp"],[46,"images/bg_veil_broadcast.webp"],[60,"images/bg_area_city_night.webp"]]],["無盡軌跡 薄明之戰 貳",[[0,"images/igarashi_fade.webp"],[3,"images/roar_battle.webp"],[23,"images/area_mourn.webp"],[30,"images/takawa_study.webp"],[34,"images/arc_run.webp"],[37,"images/kulu_sake.webp"],[44,"images/kulu_despair.webp"],[47,"images/arashiyama_elder.webp"],[51,"images/kouen_mural.webp"],[55,"images/proto_wait.webp"],[67,"images/bg_mine_cave.webp"],[72,"images/arc_waterfall.webp"],[78,"images/volt_river.webp"],[86,"images/tia_watch.webp"],[90,"images/kokumei_forest.webp"],[93,"images/koushou_shock.webp"],[97,"images/veil_furnace.webp"],[108,"images/kulu_fireworks.webp"],[112,"images/kouen_mural.webp"],[114,"images/area_fishing.webp"],[121,"images/bg_governor_office.webp"],[125,"images/koushou_water_ruins.webp"],[129,"images/kulu_fire_ruins.webp"],[135,"images/mini_igarashi.webp"],[139,"images/takawa_think.webp"],[146,"images/bg_governor_office.webp"],[149,"images/bg_source_island.webp"],[159,"images/volt_defeat.webp"],[165,"images/area_farewell.webp"],[169,"images/bg_source_island.webp"],[174,"images/kokumei_farewell.webp"],[185,"images/proto_defeat.webp"],[192,"images/bg_source_island.webp"],[201,"images/kulu_resolve.webp"],[223,"images/zoma_defeat.webp"],[230,"images/bg_source_island.webp"],[241,"images/jareth_final_form.webp"],[245,"images/lanlan_form.webp"],[257,"images/arc_ending.webp"]]],["無盡軌跡 薄明之戰 壹",[[0,"images/cover01.webp"],[3,"images/arc_escape.webp"],[16,"images/ultima_lab.webp"],[31,"images/bg_village_peace.webp"],[37,"images/bg_village_war.webp"],[39,"images/volt_attack.webp"],[48,"images/bg_village_war.webp"],[51,"images/roar_resolve.webp"],[58,"images/proto_climb.webp"],[66,"images/koushou_fall.webp"],[72,"images/kokumei_river.webp"],[81,"images/bg_forest_day.webp"],[88,"images/kulu_village_fire.webp"],[100,"images/igarashi_ball.webp"],[104,"images/volt_attack.webp"],[109,"images/bg_forest_day.webp"],[115,"images/igarashi_rain.webp"],[119,"images/kulu_berserk.webp"],[127,"images/takawa_lake.webp"],[131,"images/kulu_smoke.webp"],[136,"images/igarashi_captured.webp"],[139,"images/proto_throne.webp"],[147,"images/kokumei_cry.webp"],[167,"images/bg_forest_day.webp"],[171,"images/proto_throne.webp"],[177,"images/bg_forest_day.webp"],[184,"images/veil_question.webp"],[191,"images/igarashi_ship.webp"],[196,"images/bg_area_waste_day.webp"],[199,"images/arc_mountain.webp"],[201,"images/kulu_cry.webp"],[205,"images/arc_panic.webp"],[210,"images/bg_area_city_day.webp"],[212,"images/bg_governor_office.webp"],[215,"images/igarashi_resolve.webp"],[218,"images/area_deploy.webp"],[225,"images/bg_governor_office.webp"],[233,"images/area_playful.webp"],[238,"images/jareth_source.webp"],[240,"images/ultima_control.webp"],[245,"images/bg_area_city_night.webp"],[248,"images/bg_darknet.webp"],[250,"images/volt_confront.webp"],[252,"images/wos_beast.webp"],[256,"images/bg_governor_office.webp"],[261,"images/zoma_appear.webp"],[266,"images/igarashi_fade.webp"]]],["學園祭 渾解",[[0,"images/louka_bg.webp"],[3,"images/show_bg.webp"],[15,"images/bg_naka.webp"],[20,"images/gym_bg.webp"],[68,"images/bg_sunset.webp"],[97,"images/airship_bg.webp"],[132,"images/ikari.webp"],[162,"images/airship_bg.webp"]]],["學園祭 巡展",[[0,"images/bg_naka.webp"],[16,"images/green_bg.webp"],[36,"images/greensay_bg.webp"],[45,"images/green_bg.webp"],[56,"images/speech_bg.webp"],[79,"images/bg_naka.webp"],[84,"images/lunch_bg.webp"],[92,"images/bakery_bg.webp"],[124,"images/bg_naka.webp"],[127,"images/louka_bg.webp"]]],["學園祭 勝手",[[0,"images/bg2.webp"],[11,"images/bg_plain.webp"],[40,"images/chitar_bg.webp"],[50,"images/bg_naka.webp"],[65,"images/bg2.webp"],[72,"images/bg_water.webp"],[85,"images/bg2.webp"],[100,"images/bg_douwin.webp"],[124,"images/bg_run.webp"],[136,"images/bg_naka.webp"]]],["學園祭 啟幕",[[0,"images/bg_school.webp"],[42,"images/bg_run.webp"],[62,"images/bg2.webp"],[90,"images/bg_naka.webp"]]],["✦ 無盡軌跡",[[0,"images/HISTORY.webp"]]],["聚學舍",[[0,"images/GS.webp"]]],["賦形日",[[0,"images/BIRTH.webp"]]],["誓奪爪盟",[[0,"images/OC.webp"]]],["詛碼團",[[0,"images/ZOMATAN.webp"]]],["艾瑞爾軍",[[0,"images/AREAAR.webp"]]],["野性之聲",[[0,"images/VOICE.webp"]]],["對手",[[0,"images/RIVAL.webp"]]],["崩川牛子",[[0,"images/BON.webp"]]],["美食",[[0,"images/FOOD.webp"]]],["信仰",[[0,"images/OATH.webp"]]],["節日",[[0,"images/DAYS.webp"]]],["夥伴",[[0,"images/PART.webp"]]],["面貌",[[0,"images/FACE.webp"]]],["假如",[[0,"images/IF.webp"]]]], params=new URLSearchParams(location.search);
+ const urls=[["破詛者宣言",[[0,"images/bg_area_city_night.webp"],[4,"images/bg_veil_broadcast.webp"],[17,"images/bg_secret_archive.webp"],[23,"images/bg_veil_broadcast.webp"],[42,"images/bg_fund_transfer.webp"],[46,"images/bg_veil_broadcast.webp"],[60,"images/bg_area_city_night.webp"]]],["無盡軌跡 薄明之戰 貳",[[0,"images/igarashi_fade.webp"],[3,"images/roar_battle.webp"],[23,"images/area_mourn.webp"],[30,"images/takawa_study.webp"],[34,"images/arc_run.webp"],[37,"images/kulu_sake.webp"],[44,"images/kulu_despair.webp"],[47,"images/arashiyama_elder.webp"],[51,"images/kouen_mural.webp"],[55,"images/proto_wait.webp"],[67,"images/bg_mine_cave.webp"],[72,"images/arc_waterfall.webp"],[78,"images/volt_river.webp"],[86,"images/tia_watch.webp"],[90,"images/kokumei_forest.webp"],[93,"images/koushou_shock.webp"],[97,"images/veil_furnace.webp"],[108,"images/kulu_fireworks.webp"],[112,"images/kouen_mural.webp"],[114,"images/area_fishing.webp"],[121,"images/bg_governor_office.webp"],[125,"images/koushou_water_ruins.webp"],[129,"images/kulu_fire_ruins.webp"],[135,"images/mini_igarashi.webp"],[139,"images/takawa_think.webp"],[146,"images/bg_governor_office.webp"],[149,"images/bg_source_island.webp"],[159,"images/volt_defeat.webp"],[165,"images/area_farewell.webp"],[169,"images/bg_source_island.webp"],[174,"images/kokumei_farewell.webp"],[185,"images/proto_defeat.webp"],[192,"images/bg_source_island.webp"],[201,"images/kulu_resolve.webp"],[223,"images/zoma_defeat.webp"],[230,"images/bg_source_island.webp"],[241,"images/jareth_final_form.webp"],[245,"images/lanlan_form.webp"],[257,"images/arc_ending.webp"]]],["無盡軌跡 薄明之戰 壹",[[0,"images/cover01.webp"],[3,"images/arc_escape.webp"],[16,"images/ultima_lab.webp"],[31,"images/bg_village_peace.webp"],[37,"images/bg_village_war.webp"],[39,"images/volt_attack.webp"],[48,"images/bg_village_war.webp"],[51,"images/roar_resolve.webp"],[58,"images/proto_climb.webp"],[66,"images/koushou_fall.webp"],[72,"images/kokumei_river.webp"],[81,"images/bg_forest_day.webp"],[88,"images/kulu_village_fire.webp"],[100,"images/igarashi_ball.webp"],[104,"images/volt_attack.webp"],[109,"images/bg_forest_day.webp"],[115,"images/igarashi_rain.webp"],[119,"images/kulu_berserk.webp"],[127,"images/takawa_lake.webp"],[131,"images/kulu_smoke.webp"],[136,"images/igarashi_captured.webp"],[139,"images/proto_throne.webp"],[147,"images/kokumei_cry.webp"],[167,"images/bg_forest_day.webp"],[171,"images/proto_throne.webp"],[177,"images/bg_forest_day.webp"],[184,"images/veil_question.webp"],[191,"images/igarashi_ship.webp"],[196,"images/bg_area_waste_day.webp"],[199,"images/arc_mountain.webp"],[201,"images/kulu_cry.webp"],[205,"images/arc_panic.webp"],[210,"images/bg_area_city_day.webp"],[212,"images/bg_governor_office.webp"],[215,"images/igarashi_resolve.webp"],[218,"images/area_deploy.webp"],[225,"images/bg_governor_office.webp"],[233,"images/area_playful.webp"],[238,"images/jareth_source.webp"],[240,"images/ultima_control.webp"],[245,"images/bg_area_city_night.webp"],[248,"images/bg_darknet.webp"],[250,"images/volt_confront.webp"],[252,"images/wos_beast.webp"],[256,"images/bg_governor_office.webp"],[261,"images/zoma_appear.webp"],[266,"images/igarashi_fade.webp"]]],["學園祭 渾解",[[0,"images/louka_bg.webp"],[3,"images/show_bg.webp"],[15,"images/bg_naka.webp"],[20,"images/gym_bg.webp"],[68,"images/bg_sunset.webp"],[97,"images/airship_bg.webp"],[132,"images/ikari.webp"],[162,"images/airship_bg.webp"]]],["學園祭 巡展",[[0,"images/bg_naka.webp"],[16,"images/green_bg.webp"],[36,"images/greensay_bg.webp"],[45,"images/green_bg.webp"],[56,"images/speech_bg.webp"],[79,"images/bg_naka.webp"],[84,"images/lunch_bg.webp"],[92,"images/bakery_bg.webp"],[124,"images/bg_naka.webp"],[127,"images/louka_bg.webp"]]],["學園祭 勝手",[[0,"images/bg2.webp"],[11,"images/bg_plain.webp"],[40,"images/chitar_bg.webp"],[50,"images/bg_naka.webp"],[65,"images/bg2.webp"],[72,"images/bg_water.webp"],[85,"images/bg2.webp"],[100,"images/bg_douwin.webp"],[124,"images/bg_run.webp"],[136,"images/bg_naka.webp"]]],["學園祭 啟幕",[[0,"images/bg_school.webp"],[42,"images/bg_run.webp"],[62,"images/bg2.webp"],[90,"images/bg_naka.webp"]]],["✦ 無盡軌跡",[[0,"images/HISTORY.webp"]]],["聚學舍",[[0,"images/fox_bg.webp"]]],["賦形日",[[0,"images/BIRTH.webp"]]],["誓奪爪盟",[[0,"images/OC.webp"]]],["詛碼團",[[0,"images/ZOMATAN.webp"]]],["艾瑞爾軍",[[0,"images/AREAAR.webp"]]],["野性之聲",[[0,"images/VOICE.webp"]]],["對手",[[0,"images/RIVAL.webp"]]],["崩川牛子",[[0,"images/BON.webp"]]],["美食",[[0,"images/FOOD.webp"]]],["信仰",[[0,"images/OATH.webp"]]],["節日",[[0,"images/DAYS.webp"]]],["夥伴",[[0,"images/PART.webp"]]],["面貌",[[0,"images/FACE.webp"]]],["假如",[[0,"images/IF.webp"]]]], params=new URLSearchParams(location.search);
  let title=params.get('chapter')||'', step=0;
  if(!title && !params.has('music') && params.get('view')==='resume'){
   try{const p=JSON.parse(localStorage.getItem('ee_vn_read_v1'));if(p && p.step>0 && p.step<p.total-1){title=p.title;step=p.step}}catch(e){}
@@ -737,7 +737,7 @@ body.browsing #stage{visibility:hidden}
 #chapter-list .chapter-card:hover,#chapter-list .chapter-card:focus-visible{background:linear-gradient(90deg,transparent,#ffa55c1c,transparent)}
 #chapter-list .chapter-card:hover .chapter-card-title,#chapter-list .chapter-card.active .chapter-card-title{color:var(--gold)}
 #chapter-list .story-row{justify-content:flex-start}
-#chapter-list .story-row img{width:clamp(120px,10vw,168px);height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;flex:none;background-size:cover;background-position:center;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+#chapter-list .story-row img{width:clamp(120px,10vw,168px);height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center top;flex:none;background-size:cover;background-position:center top;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
 #chapter-list .chapter-card-title{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .85rem;font-size:1.145rem;font-weight:750;color:var(--paper);letter-spacing:.05em;line-height:1.5}
 #chapter-list .catalog-copy{min-width:0;display:grid;gap:.3rem}
 .new-tag{background:var(--gold);color:var(--ink);font:bold .78rem/1.1 Arial,sans-serif;letter-spacing:.065em;padding:3px 7px;clip-path:polygon(0 0,100% 0,100% 77%,90% 100%,0 100%)}
@@ -814,6 +814,49 @@ body.browsing #stage{visibility:hidden}
 @media(max-height:520px) and (min-width:661px){
  #chapter-modal .modal-tab-group{padding-right:8rem}
 }
+
+/* 圖落在螢幕中央，署名跟著實際畫面邊界，手機上下的留黑也不會帶走署名。 */
+.signed-view{position:absolute;inset:0;display:none;pointer-events:none;place-items:center;z-index:3;background:var(--ink);overflow:hidden}
+.signed-print{position:relative;display:block;width:min(100vw,calc(100vh * var(--photo-ratio,1.5)));width:min(100vw,calc(100dvh * var(--photo-ratio,1.5)));aspect-ratio:var(--photo-ratio,1.5);max-height:100%;max-width:100%;container-type:inline-size}
+.signed-print .art-source{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.signed-print .art-signature{position:absolute;left:50%;transform:translateX(-50%);bottom:5%;width:clamp(108px,22%,820px);max-width:30%;height:auto;opacity:1;display:block;filter:drop-shadow(0 1px 2px #000) drop-shadow(0 2px 7px #0009)}
+.signed-view[data-failed]::after{content:"圖片暫時無法顯示，點一下返回";position:absolute;padding:1rem;color:var(--paper);text-align:center}
+.signed-view[data-failed] .signed-print{visibility:hidden}
+
+
+body.vn-ui-hidden #stage-view{display:grid;z-index:8}
+#chapter-list .resume-row{background:color-mix(in srgb,var(--gold) 7%,transparent);padding:10px 12px;border-inline-start:2px solid var(--gold);margin-top:1rem}
+#chapter-list .resume-row .chapter-card-title{font-size:1rem}
+#chapter-list .resume-row .summary{font-size:.9rem}
+#chapter-list .resume-row .catalog-copy{display:flex;gap:.15rem 1rem;align-items:baseline;flex-wrap:wrap}
+#chapter-list .story-row img{object-position:50% 0;background-position:50% 0}
+.ending-links a:first-child{display:inline-flex;align-items:center;gap:.42rem;color:var(--pale);font-weight:700}
+.ending-links svg{width:1.15rem;height:1.15rem}
+#music-stage-title{display:block;font-size:1.15rem;line-height:1.4;font-weight:bold;color:var(--gold)}
+#music-stage-desc{display:block;font-size:.88rem;color:var(--dim);line-height:1.55;margin-top:4px}
+.music-stage-header{gap:10px;flex-wrap:wrap;overflow-wrap:anywhere}
+.music-stage-header>div{flex:1 1 11rem;min-width:0}
+#watch-youtube{font:600 .9rem/1.3 Arial,sans-serif;color:var(--pale);padding:.6rem .1rem;white-space:nowrap;text-underline-offset:4px;text-decoration:none}
+#watch-youtube:hover{text-decoration:underline}
+#music-stage-panel .music-stage-content{flex-shrink:0}
+#music-stage-panel .music-stage-video{min-height:200px;min-width:min(200px,100%);border-radius:0;overflow:visible;transition:none}
+#music-stage-panel.shorts-mode .music-stage-video{min-width:min(200px,100%);max-height:none;align-self:center}
+#music-stage-panel .music-stage-video iframe{display:block;background:#000}
+#song-cover{position:absolute;inset:0;border:0;background:var(--ink);color:var(--ink);cursor:pointer;font-family:inherit;overflow:hidden;width:100%;height:100%;padding:0}
+#song-cover>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .5s}
+#song-cover:hover>img{transform:scale(1.025)}
+#song-cover>span{display:inline-flex;gap:.54rem;align-items:center;justify-content:center;position:absolute;bottom:5%;left:4%;padding:.66rem .95rem;box-shadow:0 3px 12px #0008;background:linear-gradient(112deg,var(--pale),var(--gold));font-size:1rem;font-weight:800;letter-spacing:.04em;min-height:46px;max-width:94%;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+#song-cover svg{flex:none}
+#song-cover:focus-visible{outline:3px solid var(--pale);outline-offset:-3px}
+@media (max-width:768px){#music-stage-panel:not(.shorts-mode) .music-stage-video{flex:none!important;width:100%}}
+@media (max-height:480px){
+ #music-stage-panel.shorts-mode .music-stage-video{min-height:200px;height:max(200px,calc(100dvh - 110px));width:auto;aspect-ratio:auto}
+ #music-stage-panel:not(.shorts-mode) .music-stage-content{flex-wrap:wrap}
+ #music-stage-panel:not(.shorts-mode) .music-stage-video{max-width:100%;width:100%;flex:1 1 310px!important}
+ #music-stage-panel:not(.shorts-mode) .music-stage-lyrics{flex:1 1 200px}
+}
+@media(prefers-reduced-motion:reduce){#song-cover>img{transition:none}}
+
 </style>
 <link rel="stylesheet" href="theme.css">
 </head>
@@ -828,6 +871,7 @@ body.browsing #stage{visibility:hidden}
     <!-- 雙背景層 -->
     <div id="bg1" class="bg-layer active"></div>
     <div id="bg2" class="bg-layer"></div>
+    <span class="signed-view" id="stage-view" aria-hidden="true"><span class="signed-print"><img class="art-source" alt="" draggable="false"><img src="images/banner.webp" class="art-signature" alt="" draggable="false"></span></span>
 
     <!-- 右上角控制工具列 -->
     <div id="controls-bar" onclick="event.stopPropagation()">
@@ -835,20 +879,24 @@ body.browsing #stage{visibility:hidden}
       <button id="auto-btn" class="ctrl-btn" onclick="toggleAuto()">自動</button>
       <button class="ctrl-btn" onclick="openLogModal()">回顧</button>
       <button id="audio-btn" class="ctrl-btn" onclick="toggleSound()">配樂</button>
-      <button class="ctrl-btn" onclick="toggleVnUI(event)" title="隱藏對話框觀看純背景">隱藏</button>
+      <button class="ctrl-btn" id="view-stage" onclick="toggleVnUI(event)" title="隱藏對話框觀看純背景">隱藏</button>
     </div>
 
     <!-- 荒野焰嵐影音播放卡片（取代對話框） -->
   <div id="music-stage-panel" onclick="event.stopPropagation()">
     <div class="music-stage-header">
       <div>
-        <span id="music-stage-title" style="font-size: 1.15rem; font-weight: bold; color: #e07b46;">樂曲標題</span>
-        <span id="music-stage-desc" style="font-size: 0.75rem; color: #aaa; margin-left: 8px;">樂曲說明</span>
+        <span id="music-stage-title">樂曲標題</span>
+        <span id="music-stage-desc">樂曲說明</span>
       </div>
+      <a id="watch-youtube" target="_blank" rel="noopener">YouTube ↗</a>
     </div>
     <div class="music-stage-content">
         <div class="music-stage-video">
-          <iframe title="荒野焰嵐影音" id="music-stage-iframe" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <button id="song-cover" type="button" onclick="startPerformance()">
+            <img id="song-picture" alt="">
+            <span><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/></svg><span id="cover-action">播放 MV</span></span>
+          </button>
         </div>
         <div class="music-stage-lyrics" id="music-stage-lyrics">歌詞內容</div>
       </div>
@@ -882,8 +930,8 @@ body.browsing #stage{visibility:hidden}
        <button id="next-story" hidden></button><button onclick="openChapterModal()">回到篇章</button>
      </div>
      <div class="ending-links">
+       <a href="https://myship.7-11.com.tw/general/detail/GM2608074156966" target="_blank" rel="noopener" onclick="endingLink('Shop711_Click')"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h16l1 13H3zM8 10V6a4 4 0 0 1 8 0v4"/></svg>看看角色周邊</a>
        <a href="https://www.bookwalker.com.tw/search?v=1147&series_display=1" target="_blank" rel="noopener" onclick="endingLink('Book_Walker_Click')">試閱與收藏原著</a>
-       <a href="https://myship.7-11.com.tw/general/detail/GM2608074156966" target="_blank" rel="noopener" onclick="endingLink('Shop711_Click')">看看角色周邊</a>
      </div>
   </div>
   <!-- 歷史履歷 Log 彈窗 -->
@@ -903,8 +951,8 @@ body.browsing #stage{visibility:hidden}
        </div>
        <nav class="modal-tab-group" aria-label="劇場分類">
         <button class="modal-tab-btn" id="tab-btn-theme" onclick="switchChapterTab('theme')">故事篇章</button>
-        <button class="modal-tab-btn" id="tab-btn-echo" onclick="switchChapterTab('echo')">回聲殘響<span class="tab-detail">設定與軼事</span></button>
         <button class="modal-tab-btn" id="tab-btn-flame" onclick="switchChapterTab('flame')">荒野焰嵐<span class="tab-detail">音樂與演出</span></button>
+        <button class="modal-tab-btn" id="tab-btn-echo" onclick="switchChapterTab('echo')">回聲殘響<span class="tab-detail">設定與軼事</span></button>
        </nav>
        <p id="category-copy" hidden></p>
        <div id="chapter-list" class="modal-body"></div>
@@ -912,11 +960,11 @@ body.browsing #stage{visibility:hidden}
   </div>
 
   <script>
-    // 篇章上架時可以設 isNew: true。order 排序，follow 指定下一篇，synopsis 為選篇短介。
+    // 篇章上架時可以設 isNew: true。在末尾加入新篇。省略 issue 會排在最前，手動指定時數字越大越新。follow 指定下一篇，synopsis 為選篇短介。
     const announcements = [
   {
       title: "破詛者宣言",
-      isNew: true, thumb: "images/news10.webp", synopsis: "全城的螢幕同時暗了下來。下一秒，白珥向眾人行了個紳士禮。",
+      isNew: true, thumb: "images/news10.webp", synopsis: "全城的螢幕同時暗了下來。下一秒，白珥向眾人行了個紳士禮。", issue: 22,
       badge: "主題進展",
       bgImage: "images/bg_area_city_night.webp",
       story: [
@@ -985,7 +1033,7 @@ body.browsing #stage{visibility:hidden}
     },    
  {
       title: "無盡軌跡 薄明之戰 貳",
-      order: 2, synopsis: "告別恩師後，他們得自己決定，往後的路該怎麼走。",
+      synopsis: "告別恩師後，他們得自己決定，往後的路該怎麼走。", issue: 21,
       badge: "無盡軌跡",
       bgImage: "images/igarashi_fade.webp",
       story: [
@@ -1260,7 +1308,7 @@ body.browsing #stage{visibility:hidden}
     },
 {
       title: "無盡軌跡 薄明之戰 壹",
-      order: 1, follow: "無盡軌跡 薄明之戰 貳", synopsis: "暴雨中，洛爾和克爾在泥濘裡發現了一名受傷的犬族青年。",
+      follow: "無盡軌跡 薄明之戰 貳", synopsis: "暴雨中，洛爾和克爾在泥濘裡發現了一名受傷的犬族青年。", issue: 20,
       badge: "無盡軌跡",
       bgImage: "images/cover01.webp",
       story: [
@@ -1544,7 +1592,7 @@ body.browsing #stage{visibility:hidden}
 
     {
         title: "學園祭 渾解",
-      series: "學園祭", order: 4, synopsis: "克明輕轉法杖，視聽教室裡懸掛的玻璃片接連亮了起來。",
+      series: "學園祭", synopsis: "克明輕轉法杖，視聽教室裡懸掛的玻璃片接連亮了起來。", issue: 19,
         badge: "主題進展",
         bgImage: "images/louka_bg.webp",
         story: [
@@ -1731,7 +1779,7 @@ body.browsing #stage{visibility:hidden}
       },
       {
   title: "學園祭 巡展",
-      series: "學園祭", order: 3, follow: "學園祭 渾解", synopsis: "崩對科展興趣缺缺，倒是很想知道，身旁的人為什麼跟著他。",
+      series: "學園祭", follow: "學園祭 渾解", synopsis: "崩對科展興趣缺缺，倒是很想知道，身旁的人為什麼跟著他。", issue: 18,
   badge: "主題進展",
   bgImage: "images/bg_naka.webp",
   story: [
@@ -1910,7 +1958,7 @@ body.browsing #stage{visibility:hidden}
 },
       {
         title: "學園祭 勝手",
-      series: "學園祭", order: 2, follow: "學園祭 巡展", synopsis: "才剛躍下峭壁，亞爾克就發現自己還是追不上銳步教授。",
+      series: "學園祭", follow: "學園祭 巡展", synopsis: "才剛躍下峭壁，亞爾克就發現自己還是追不上銳步教授。", issue: 17,
         badge: "主題進展",
         bgImage: "images/bg2.webp",
         story: [
@@ -2063,9 +2111,9 @@ body.browsing #stage{visibility:hidden}
       },
       {
         title: "學園祭 啟幕",
-      series: "學園祭", order: 1, follow: "學園祭 勝手", synopsis: "無人機灑下漫天花瓣，聚學舍迎來一群格外引人注目的客人。",
+      series: "學園祭", follow: "學園祭 勝手", synopsis: "無人機灑下漫天花瓣，聚學舍迎來一群格外引人注目的客人。", issue: 16,
         badge: "主題進展",
-        bgImage: "images/background.webp",
+        bgImage: "images/background01.webp",
         story: [
           { speaker: "■學園祭 啟幕", text: "聚學舍的學園祭，是這座頂尖學府向世人展示力量的絕佳舞台。科展與園遊會的喧鬧人群間，能聽見此起彼落的歡呼與驚嘆聲。", bgUrl: "images/bg_school.webp"},
           { text: "然而，今年的慶典中卻流動著一股不尋常的暗湧。" },
@@ -2200,90 +2248,105 @@ body.browsing #stage{visibility:hidden}
       },
       {
         title: "✦ 無盡軌跡",
+      issue: 15,
         badge: "回聲殘響",
         bgImage: "images/HISTORY.webp",
         rawText: `✦ 無盡軌跡 外傳篇章【無盡探途】： 早於人類建立劃時代文明的一千年前，一顆神秘隕石轟然撞擊這顆星球，撕裂出一個充滿元素結晶的異空間。在人類學者奧法魯斯的引導下，「創」帶著第一批族人嘗試將自身賦形為「獸人」姿態，並建立起最早的棲息聚落——「元素之源」。\n\n為了應對預言書《亞榭洛》中「星球將陷入枯竭」的末日預兆，無名決定成立探索隊「無盡元素」跨出邊界，尋求與星球對話的契機。隊伍集結了崩、制、影、劫、創與耀等夥伴。\n\n探索隊踏上西方大陸，在「維那嶺」協助人類領主雷瓦與萊昂父子對抗肆虐當地的災禍。他們建立了地下研究工坊與負責生態調查的「原界庫」，更於火山深處歷經生死交關的慘烈鏖戰，成功討伐禍源脈殤獸「熔岩龍」。這趟漫長的遠征推動了早期人類與元素一族的技術交融，讓夥伴們在生死磨練中各自確立了權能的定位。然而，隨著守護者戴爾莫格的失蹤與夥伴犺的絕然背叛，這段歲月也為千年後的宿命與離合埋下了最初的伏筆。\n\n離別維那嶺後，一行人搭船渡過茫茫大海，抵達北方大陸的門戶「港鎮」。在籌備深入內陸的物資與獸力車期間，探索隊意外被捲入掌控港鎮暗處秩序的黑幫組織「霸潮盟」。影為了打探情報與建立聯繫，刻意在賭場輸光旅費，引來霸潮盟老大「格洛薩」要求他們以「打工守門」抵債。\n\n數日後，格洛薩親自坐鎮高額賭局，影老哥在最後一刻憑藉權能逆轉翻盤。格洛薩大為欣賞這份膽識與手腕，履行承諾歸還了抵押物，並親自寫下通關信函、為他們安排前往內陸聚落「艾瑞拉」的獸力車隊，同時委託他們調查商路被阻斷的真正原因。\n\n為了追查預言與地脈異變的源頭，探索隊挺進風雪深處，終於與傳說中能操控古老地脈的神秘游牧民族「白原行族」產生接觸。然而族長「伊格拉罕」對外來者與異樣力量抱持戒心與排外立場。這群攜帶著未知元素權能的探索隊成員被冷酷地指控為「罪人」，使探索隊的北原之旅瞬間陷入空前的停滯與敵意之中……\n\n無盡軌跡 本傳篇章【薄明之戰】： 數百年前，救世學者阿爾提瑪在最後一搏的實驗中，終於找到無限能源體「元素結晶」，為世人開啟了運用元素的劃時代新世紀。然而，求知心切的阿爾提瑪為了追求極限力量，對星球意識龍神「賈瑞斯」伸出魔爪將其軀體擊碎。賈瑞斯在結晶化前，用最後的力量與阿爾提瑪互相爭奪賦形，將腹部分裂出的十三位新生代元素族人投入世界之中。\n\n歲月流轉，阿爾提瑪企圖進一步打破賈瑞斯的結晶壁、奪取星球意識的擔任權。他操縱著普洛特、弗爾特以及白珥組成的「詛碼團」，在各大陸引發毀滅性的戰火與災難。\n為了守護家園，人類青年洛爾與高和一行人，攜手克爾、亞爾克等獸人同伴組成「野性之聲」，並與艾瑞爾、五十嵐的「艾瑞爾軍」結為聯合陣線。\n\n在慘烈的戰火中，五十嵐為了盡早終結戰事解放權能試圖擊敗詛碼，但最終耗盡力量解除賦形消逝；在一番努力下，眾人集結於已成廢墟的元素之源展開最後決戰。於犧牲近半數的夥伴後，面對阿爾提瑪與究極元素的終極殺招，賈瑞斯在時間倒轉的洪流中，將逝去同伴們的意念與紅焰結晶融合，二次賦形誕生出「嵐懶」，終以一拳擊碎究極元素並降下萬物回生的奇蹟，迎來「薄明之戰」的勝利。\n\n無盡軌跡 本傳篇章【再契選與聚學舍】： 戰火平息後，阿爾提瑪在長達數年的沉澱後與賈瑞斯和解，被包容並推舉為新任星球意識；賈瑞斯則重獲自由身軀遊歷世界。眾人迎來了難得的和平歲月，各自踏上嶄新的旅程。\n洛爾在嵐光鎮開起了小餐館，並有克爾與亞爾克常伴左右；高翔與克明推進了狼人村的農業改革與友好宣誓。眾人更組成樂團「荒野焰嵐」，由天性散漫的嵐懶負責作詞、克爾擔任主唱，在拖稿、練團與排演中共演充滿笑聲的溫馨日常。\n\n然而，昔日休眠的上古元素們相繼甦醒，組成黑幫「誓奪爪盟」。領袖「劫」極度不滿人類繼任星球意識，在暗中發起伏擊、擒獲克爾並強行奪取能力，並向聯合陣線發出戰帖，意圖重啟星球意識的任命權。\n為了應對誓奪爪盟的威脅，聯合陣線的成員們來到艾瑞爾城的最高學府「聚學舍」進修。在這裡，眾人體會到未曾接觸過的校園生活，也在重獲新生的阿爾提瑪指導下逐漸開發出第二權能。\n\n另一方面，主導契選的「裁」宣告將進行共八場對局的【再契選】，並要求雙方組織合力建造連結宇宙的「星脈天軌」。在日常與契選對決交織推進下，目前的對戰戰況如下：\n\n第一場【交勁之戰】：高翔與克明深入古堡，面對制所操控的重砲與鋼鐵巨人，以驚險之差奪下首勝。\n\n第二場【統率試煉】：劫將試煉包裝成全球火熱的「競域激鬥」卡牌大賽，召喚泰坦一擊逆轉勝負，將比分扳平。\n\n第三場【禱頌之戰】：影在歌劇院與詛碼展開神祇頌歌對決，最終打成和局。\n\n第四場【掘發試煉】：高和與五十嵐在雨林中，憑藉默契與新權能完成水脈導流，為聯合陣線再下一城。\n\n但在歡笑與競賽的背後，新型共鳴石正被暗中大規模散布，漸漸引發社會的不安與紛亂。隨著再契選正式過半，古老的預言與「最後十三種可能性」逐漸浮上檯面，大夥正一同邁向無可避免的風暴之中……`
       },
       {
         title: "聚學舍",
+      issue: 14,
         badge: "回聲殘響",
-        bgImage: "images/GS.webp",
+        bgImage: "images/fox_bg.webp",
         rawText: `■歷史淵源：聚學舍最初是由救世學者阿爾提瑪年輕時所親手創立的學校組織。那是個全星球身處能源枯竭危機的沉重世代，阿爾提瑪在艾瑞拉的大學院裡以第一名的優秀成績畢業後，由於才華過人且深深為稀有又神秘的元素結晶所展現的潛能所著迷，他接受了學院的邀請回到學校裡，與志同道合的教授、學者們從事新能源的研究。\n\n隨著他的研究進展步上正軌，學院高層看中他的貢獻以及世間的迫切需求，於校務會議將校長之位以及管理權力全數讓渡給他。阿爾提瑪便藉此機會重整並重新命名為「聚學舍」。當時的勢力分布，主要由西方大陸的嵐光城以及北方大陸的艾瑞拉平衡管理，原本艾瑞拉在科技上與嵐光城不相上下，但在阿爾提瑪眾多嶄新且跨世代的想法引導下，聚學舍便推動這座城市走向進步的頂峰。\n\n■危機面前的禁忌手段：然而，由於自然環境與地脈循環在當時不斷惡化，導致星球平衡開始崩壞。這使得聚學舍的能源研究其急迫度日漸緊縮。\n\n阿爾提瑪為了讓實驗能有效進展，開始採取不顧手段的方針驅使艾瑞拉的官員暗中「弄來」各種實驗體與素材。畢竟在拯救世界的宏大危機面前，這些小小的犧牲都顯得微不足道。為了秘密處理這些踩在倫理紅線上的研究，阿爾提瑪讓底下的研究員往北方大陸各處散開、闢設隱密的地下實驗室，以便就近處理與研究那些運送而來的物資。\n\n這些激進的行為在存亡危急時刻終於獲得回報。阿爾提瑪成功提煉出由他整合過的元素結晶，以人類生靈的意志與智慧破除星球對元素一族的制衡枷鎖，並成功讓龍神賈瑞斯調和元素與星球之間的能量循環，重置了即將毀滅的星球。但阿爾提瑪自己卻也因此捲入能量洪流中，自世人眼前消失。\n\n■神諭傳承與元素使用者的誕生：聚學舍在失去這位傳奇學者後並沒有停下脚步，由艾瑞拉的官僚指派了自己的人選接替校長職位。\n\n而在阿爾提瑪在元素之源參悟與進修的漫長日子中，並未完全斷絕與世界的聯繫。他會不時利用「降下神諭」方式，將賈瑞斯所具備的元素科技與知識傳達給聚學舍的生徒與研究夥伴。原本世人對這些虛無飄渺的神諭只以為是瘋子的胡言語，但在西方大陸某個古老望族世代傳承下來的典籍對照下，學者們震驚地發現這些知識並非一派胡言，反無比精準地教導世人該如何引出、使用元素結晶的力量。\n\n不久，聚學舍就在一屆的選拔中成功找到第一批能夠操使元素能量的「元素使用者」們，由他們引出元素結晶中的高能並儲存在各式儲能設備中供社會運轉。這科技的普及大幅取代並避免原本只能依靠開發、開採星球天然資源而導致滅亡的後果，徹底改寫世界的文明軌跡。\n\n■二次轉型：隨著時光流逝，賈瑞斯的口述知識漸漸無法滿足阿爾提瑪對「究極」的追求，使牠最終對賈瑞斯出手，擊碎其腹部、將力量強行分離出「十三元素」。儘管賈瑞斯在關鍵時刻將部分十三元素引渡出去，卻也將自己與龐大的知識結晶化死死定在元素之源中。\n\n阿爾提瑪在取得賦形術知識後，便替自己重新製造了一副身軀回到艾瑞拉，也成為近代「薄明之戰」的開端與組織「詛碼團」的成立。而在分離的十三元素中，艾瑞爾在受賦形時正巧處於賈瑞斯與阿爾提瑪的力量拉扯，導致他靈魂受到深深制約，被迫不時聽命於阿爾提瑪。\n\n但艾瑞爾本質總還是遵從賈瑞斯的意志。對於強行操控他的阿爾提瑪，他心中只有純粹的厭惡、毫無半點崇敬更覺得對方是個難搞且瘋狂的老頭。在半傀儡的掌控過程中，艾瑞爾一邊配合阿爾提瑪將北方大陸的科技推向頂峰，一邊暗中磨礪反叛的獠牙，不斷試圖尋找抵抗的機會。\n\n而阿爾提瑪也利用這段掌控艾瑞爾軍的時期，在城內與聚學舍開啟更為偏執的研究計劃，將學校再度拖入激進實驗的陰影。\n\n聚學舍的第二次關鍵轉型，正是爆發在詛碼團襲擊艾瑞爾城的戰役中。為了徹底脫離阿爾提瑪的掌控並清理體制，艾瑞爾與聚學舍的校友們逮到這唯一的權力交替空檔，裁撤並廢除了當時舊體制底下的所有高官暗部以及實驗部門。\n\n其中，一位從當年殘酷實驗中倖存下來的經歷者，為了不讓這種激進的實驗悲劇在後代身上重演，主動與另外兩位聚學舍校友配合艾瑞爾，對學校進行前所未有的整頓。為了防止權力再度集中引發腐敗，他們將聚學舍的監督權分散至三位新任的「創校者三巨頭」手中：\n\n睿策樺霖：擔任現任校長，留在校內親自管理、庇護聚學舍的內部師生與日常運作。\n\n影識秘爪：負責現地管理聚學舍所記錄下來的所有「真實歷史」，將其集中藏匿於與世隔絕的『學識之庫』中，防止真相被有心人利用。\n\n？？？？：憑藉著超凡的實力，在世界各處與北陸荒野巡邏、追查並處理舊體制殘留的殘黨，保護聚學舍不受那些勢力再度滲透與破壞。\n\n■未來的信念：經歷數任歷史變遷與權力轉移，如今的聚學舍已徹底洗淨當年的暗幕與激進。學校在三巨頭的管理下，延續了「追求知識」與「培養元素使用者」的最高宗旨。\n\n現在的聚學舍是全世界公認的最高學府。他們在陽光下廣招世界各地有志一同精進天賦的人才，並致力研究新式建材與未來科技。他們將秉持著這份對知識的敬畏，與所有師生、夥伴們攜手邁向共存的未來。`
       },
       {
         title: "賦形日",
+      issue: 13,
         badge: "回聲殘響",
         bgImage: "images/BIRTH.webp",
         rawText: `「嗯？已經這麼晚了啊…\n真虧你能找到這裡。沒錯，今天是我的賦形日。\n既然你都來了，我也沒打算輕易讓你走。\n…別那麼緊張，我只是想邀請你一起分享這最後的夜晚時光。\n我的願望很簡單…\n那就是——妳能留在這裡，陪著我。」`
       },
       {
         title: "誓奪爪盟",
+      issue: 12,
         badge: "回聲殘響",
         bgImage: "images/OC.webp",
         rawText: `■歷史淵源：誓奪爪盟是由元素一族的強大賦形者「劫」所一手創立的組織。據熱愛考究與探詢歷史的愛好者所言，這個組織與千年前在艾瑞拉大陸崛起的「霸潮盟」有不少相似之處，行事作風多能看見霸潮盟當年的影子。\n\n箇中原因在於劫千年前曾深受霸潮盟老大的統帥風格影響，使在管理現今的誓奪爪盟時，劫也採用「黑幫家族」的江湖風格進行人才徵召。他看重組織成員的階級實力，卻也將彼此視為不可背叛的「家人」。這種兼具野性、殘酷卻又重視羈絆的凝聚力，正是繼承自霸潮盟的教條遺產。而霸潮盟當年的部分子嗣，在千年後的今日也因緣際會地於暗中提供協助，讓其古老意志得以在現世中重新復甦。\n\n■分崩離析與千年的休眠：誓奪爪盟最初是由劫主導，並召集昔日探索隊「無盡元素」中、同時甦醒的四位元素賦形者共同成立。\n\n在千年前那場遙遠的旅途終點，曾發生過一件令所有成員痛徹心扉的遺憾──探索隊與星球的溝通宣告失敗，並直接導致「無名隊長」喪失性命。群龍無首之下，原本團結的探索隊頓時失去前進的未來與方向。此時，悲憤交加的「劫」主動擔起了統帥權責，自行繼任了隊長職務。\n\n只是，探索隊成員之一的「創」卻有自己的想法而與幾人走了不同的路。他率先接下殘局並自願擔負起與星球溝通的職責，繼任為新一代的星球意識，於往後的數百年裡不斷試圖持續星球進行對話。\n\n由於大家對創的抉擇與行為抱持著極度不信任、卻沒有更好的打算情況下，一行人最終決定進入漫長的「休眠」，以期在未來的某一天重新醒來、繼續完成這場未竟的目標。\n\n■薄明之戰後的甦醒與背叛：千年的時光轉瞬即逝。在近代的「薄明之戰」尾聲，由於救世學者阿爾提瑪的瘋狂行為，導致星球陷入前所未有的毀滅危機。阿爾提瑪在戰敗之際使用「回歸」權能企圖改寫結局；這逼得創不得不將隕落的無名前隊長重新賦形，並在其全力出擊下平定薄明之戰。\n\n然而，這場大戰所引發的權能波動也使正在休眠的劫等人就此甦醒。起初，他們面對這個陌生的新世界尚未有明確的長遠目標，於是眾人以各自探索、融入新社會為短期方針各自活動。\n\n沒想到在經歷並調查現狀後，劫與夥伴們發現，創在薄明之戰後的行為更加背離元素一族當年的初衷──居然挺立造成星球危機的阿爾提瑪繼任新一屆星球意識，這對劫等人而言是比擅自繼任還更無法接受的背叛行為。\n\n「無盡元素」是為了讓正統的元素一族去擔負、引導星球意識，而非讓一位陌生的人族生靈來染指特權。在悲憤與信仰坍塌下，劫決心將探索隊改組為「誓奪爪盟」，正式與創的陣線決裂，並制定了三個明確的方針：\n\n一．尋找出重生的無名前隊長下落，並試著將他拉攏進同一陣線。\n\n二．在民間收集資源與勢力再度舉辦「契選」，以期奪回與星球溝通的「星球意識」選拔特權。\n\n三．為了使契選有絕對獲勝的把握，必須收集能控制地脈能量的「共鳴石」。雖然元素一族無法直接操控地脈，但根據他們的經驗得知，共鳴石只要運用得當便能強化自身的權能，若能壟斷、掌握的話會十分有利。\n\n■同盟的組建與倒戈：在這三個方針之下，崩、制、影、劫、耀五位赋形者組成了利益同盟。他們首要之務，就是逼迫創交出舉辦契選的關鍵核心──被稱為『奧法魯斯的遺物』的萬解核。這個東西是與星球進行溝通的鑰匙，自從創當上星球意識後，便理所當然地將其保管在身。\n\n接著根據線報，他們得知重生、賦形不久的無名前隊長似乎失去了所有的過往記憶。於是重情感的「耀」主動提出由他去接觸、說服前隊長，看看能不能將這個最強戰力拉攏回誓奪爪盟的陣營。\n\n然而事情的發展卻超出劫的預料。耀在深入接觸了擁有新名字「嵐懶」的前隊長後，受到嵐懶那份不變的溫柔與羈絆影響，耀最終改變心意選擇背棄誓奪爪盟，回到屬於創「聯合陣線」的前隊長身邊，這一抉擇導致他與誓奪爪盟正式決裂。不過，由於嵐懶已不再有當時的全盛實力，劫也沒有將其放在眼裡。\n\n■暗流湧動的未來：儘管接連遭遇昔日夥伴的倒戈與背叛，冷酷的劫並沒有就此停下腳步，並將這些遭遇全數化為深沉恨意與前進動力，無所不用其極地尋找可用的勢力與棋子。\n\n首先，他將目光對準現今對艾瑞爾軍掌權體制不滿的激進分子、以及被總督艾瑞爾裁撤的前官僚暗部。劫以「推動復權」為號召在社會基層大肆吸納人才、經營民意，並獲得了如「伊蕾琪」這般實力強大的元素使用者特務協助。\n\n在明面上，他們以保護邊緣者與弱勢群體為口號，並聰明地利用娛樂產業作為掩護從社會的各個縫隙中嶄露頭角。\n\n接著，在復權派金主提供的情報中，誓奪爪盟掌握了「共鳴石」的消息，得知其藏在那些前官僚曾經管理、如今被廢棄的艾瑞爾軍舊研究部門中。自此，誓奪爪盟一面展開對共鳴石的搜索與地脈機關的暗地設置，一方面也讓「崩」去尋找能開採的共鳴石礦脈，以確保未來的戰略供應量。\n\n隨著計畫的進展，誓奪爪盟終於得到夢寐以求的共鳴石，也找到能為其進行打磨的行家。自此，他們開始透過地下管道將共鳴石作為「翻身的禁藥」流通、散佈給那些渴望力量的平民。\n\n這份散佈行為，最初的用意只是為了利用地脈去干涉契選的進行好獲得優勢。不過，與他們合作的復權派官僚金主私底下卻抱持不同的想法──他們企圖利用共鳴石的副作用，替自己打造另一批「私人勢力」，以此顛覆現任總督的政權。對此，劫雖然早已察查到金主們的意圖，但在彼此「攪亂軍方資源、奪取地脈」著眼點相近情況下，劫選擇冷眼旁觀、默許復權派的行徑。\n\n而今，元素一族之間的契選已進入火熱的後半戰，誓奪爪盟該如何應對這場由他們一手點燃的風暴，將成為決定未來命運的重要分水嶺。`
       },
       {
         title: "詛碼團",
+      issue: 11,
         badge: "回聲殘響",
         bgImage: "images/ZOMATAN.webp",
         rawText: `■歷史的表象 席捲世界的黑暗狂潮：隨著文明推進與人口聚集，各類結社與管理組織在明面上相繼成立。無論是因興趣交遊，或是因信仰集結，皆在規範下蓬勃發展。然而，有光必有影。在無法觸及的暗處，那些心懷野心、或被社會體制排擠的邊緣之人，因走投無路而逐步墮入黑暗，最終匯聚成了最初的「詛碼團」。\n\n原本過慣了和平生活的大眾，怎麼也沒想到這股黑暗會演變成世界的浩劫。某天，隆隆砲火打破了寧靜，數以百計的強悍暴徒與來路不明的士兵突襲城鎮、燒殺掠奪，瞬間讓無數人的故鄉面目全非、流離失所。\n\n這場災難從「嵐光大陸」開始蔓延。原本世人以為這只是人族內部的奪權鬥爭，卻沒想到，連與人族關係疏遠、位於尼爾桑大陸上的各種獸人族群也未能幸免。儘管獸人的體質普遍比人族強悍、善於在自然中狩獵，但在詛碼團幹部所掌握的「元素權能」與有組織的精準行動面前，面對這種純粹的人類惡意，獸人們一時間也無計可施。\n\n■救世的曙光與權力的合謀：面對席捲各地的戰火，世界最大的政經中樞「嵐光城」正式向艾瑞爾軍請求協助。\n\n諷刺的是，在詛碼團作亂初期，艾瑞爾軍的態度極其消極，彷彿只關心艾瑞爾城中樞的安危。即便自己大陸上的城鎮遭受襲擊，他們也未曾增兵駐守，甚至實施形同戒嚴的出入城管制。這種只求自保的舉動，一度讓艾瑞爾軍被譏笑為「擁有高科技的紙老虎」。\n\n直到某天，一則驚人的消息走漏——艾瑞爾軍內部某位重要幹部突然離職、四處遊歷。反對人士紛紛猜測，這是否是因為看不慣高層的冷酷行徑，憤而拋棄軍籍？\n\n這場風波過後不久，歷史上著名的「嵐光村襲擊事件」爆發。此事件之所以舉世震驚，是因遭遇慘劇後，一個由年輕元素賦形者們所帶領的復興組織「野性之聲」 隨即宣告成立。令人側目編制的是，該組織背後隱約有那位「前」艾瑞爾軍高層的指導身影。他們帶領全村倖存的民眾北遷，與各地流離失所的難民匯合，運用嵐光城提供的資源與賦形者的權能，奇蹟般地建造全新故鄉「嵐光鎮」。\n\n此後，艾瑞爾軍態度丕變，正式與「野性之聲」締結同盟，攜手對抗詛碼團，最終在歷史上贏得了勝利。\n\n■真實的內幕 救世學者的瘋狂實驗：上述的一切，皆是常人所熟知的歷史。然而，歷史的帷幕背後卻隱藏著令人毛骨悚然的真相。\n\n詛碼團的真正創始人，正是被世人崇拜的救世學者——阿爾提瑪。該組織成立的初衷，僅是為了掌控龍神「賈瑞斯」身上的奧秘。之所以會從小規模的「弒神」行動演變成席捲全世的災難，全因阿爾提瑪在探求神力的過程中，心智逐步走向瘋狂。\n\n在阿爾提瑪與龍神的宿命對決中，他成功奪取從其身上擊碎而出的數枚元素結晶，並在對峙中，半掌控了一位天賦之形——也就是艾瑞爾本人。\n\n藉由這個契機，這個魁儡頂著「救世學者繼承人」的光環順理成章取得艾瑞爾城的實權。阿爾提瑪從此獲得了最完美的棋子與掩護，開始肆無忌憚進行滿足自身慾望與研究的殘忍實驗。為了源源不絕的實驗品與受試者，他指示麾下的親衛戰士成立了詛碼團，在世界各地掀起戰亂以擄奪人口。\n\n另一層深謀慮的目的，是為未來奪取神權後能更順利地統治世界，因而預先向全球散播恐懼。可悲的是，當時的世界仍沉浸在對阿爾提瑪「救世學者」身份的盲目崇拜中。這種認知落差導致恐懼越發蔓延，世人對阿爾提瑪的信仰反而因恐懼而攀升，最終愚蠢地推助他增長力量。\n\n■在瘋狂的領袖之下，詛碼團的幹部亦皆非泛泛之輩：\n弗爾特 他為阿爾提瑪在禁忌實驗中創造出的人造人破壞者。\n普洛特 來自嵐光村，因過往記憶被扭曲而效忠組織的受害者。\n白珥 這位名義上的領導幹部，實際上是詛碼為了掩人耳目而使用的「外設」身份。\n\n這幾位強敵全數皆為「元素賦形者」。憑藉手中掌握的毀滅性權能，詛碼團所到之處勢如破柱，根本不是一般的常規軍事組織所能抗衡。\n\n■餘燼重燃 新生的地下盟約與未知的陰影：在野性之聲與艾瑞爾軍的「聯合陣線」反擊下，詛碼團的暴行終於在「薄明之戰」劃下句點，世界迎來了短暫的喘息。\n\n不過，隨著詛碼團銷聲匿跡，一個新的復權組織「誓奪爪盟」 緊接著成立。他們表面上與艾瑞爾軍進行定期的友誼賽，私底下卻在瘋狂整合各大地下勢力，暗中籌備著一場足以顛覆政權的驚天政變。\n\n詛碼團解散後，無數失去歸屬的殘黨為了尋求庇護而加入了誓奪爪盟。但兩者的宗旨大相徑庭，盟內複雜的人員組成與行事風格，讓不少舊部難以忍受、寧願離去，在不知名的傭兵隊中過著刀口貼血的流浪生活。\n\n然而，命運並未將這些無家可歸的遊子遺忘。\n\n某天，散落世界各地的舊部們，相繼收到一封由羚羊族獸人親手遞交的神秘信件。拆開閱讀之後，赫然發現是來自過去組織的「徵召令」。眾人半信半疑地前往約定地點一探究竟，迎接他們的不僅有昔日生死與共的戰友，更有那位傳奇的「詛碼」本人——此時的他，手中竟握著所有人夢寐以求、足以改變世界格局的「究極元素碎片」。\n\n這位向來不願輕易在人前現身的領袖，帶著凌駕一切的最強力量重回世人眼前。在極大的鼓舞下，「新生詛碼團」 宣告成立。這一次，他們順應與艾瑞爾軍簽下的地下合約，繼續隱沒在明面秩序之下，一同對抗誓奪爪盟的威脅、清理政壇下的腐敗，並在世界各地秘密獵殺偶爾現身的強大怪獸。\n\n■未解的懸疑迷霧：如今，理念全然一新的「新生詛碼團」究竟是維護和平的無名英雄，還是包裝得更完美的危險未炸彈？世人對他們的評價依然迷霧重重。\n\n然而，更詭異的小道消息在地下社會悄然流傳——明明曾是舊詛碼團核心幹部的「白珥」，最近卻被目擊頻繁出沒於敵對勢力「誓奪爪盟」的領地附近。\n\n據傳，他正隱密地在各個廢棄、晦暗的地下夾層中，舉辦著一場又一場大大小小的地下演講與集會。在那微弱而冰冷的逆光探照燈下，他對著台下的黑影們宣告著什麼？其背後真正編織的陰謀與目的，至今尚無任何一位知情人士敢透露半個字……`
       },
       {
         title: "艾瑞爾軍",
+      issue: 10,
         badge: "回聲殘響",
         bgImage: "images/AREAAR.webp",
         rawText: `■ 起源 從遊牧到高科技重鎮：艾瑞爾城是這顆星球上的科技心臟。這裡最早是由各處遷徙而來的民族，為了互相扶持而形成的聚落。起初，大家還維持著傳統的遊牧生活，但隨著星球資源越來越稀缺，這種逐水草而居的日子終究過不下去。於是，在當時盟會的統籌下展開轉型，並與西方大陸的「嵐光城」建立起往來。\n\n■ 祕聞 不能說的技術交換：說起轉型，剛開始簡直是天方夜譚，沒資源卻要發展科技根本是癡人說夢。神奇的是，嵐光大陸某個知名氏族竟然私下「大放送」，暗中讓渡大量技術。這讓艾瑞爾的科技力瞬間超車、蓋過嵐光城。\n\n至於那個氏族為什麼寧願技術外流也不留給自家家鄉？知情的人只會神祕地笑說，那是為了守住某個古老的「低調協議」。但嵐光城也未被虧待，於艾瑞爾的科技紮根後，他們也獲得先進的產品和技術支援，間接改善生活品質。\n\n■ 試煉 荒原與雪境中的實驗室：比起自然資源豐沛的嵐光大陸，艾瑞爾大陸多半是荒地與雪原，這反而讓這裡成了「實驗失敗也無妨」的最佳場所。因怕波及城市，許多實驗室乾脆散落在荒郊野外。當然，這裡不只有危險實驗，也有很多熱血的保育團隊，正為了擴大這塊大陸上稀有的自然保留區而努力著。\n\n■ 覺醒 總督與艾瑞爾軍的誕生：當救世學者阿爾提瑪發現「元素結晶」後，此地的發展便進入爆發期。就在阿爾提瑪銷聲匿跡時，一位自稱是他傳人的神祕學者橫空出世。這位「艾瑞爾」在短時間內就掌握了政經與實驗大權，並接下了最高領袖的職位。自此，現在的「艾瑞爾軍」正式成立，開始治理這片土地。\n\n■ 戰火 對抗黑暗的防線：對於詛碼團的作亂，艾瑞爾軍可沒袖手旁觀。他們一邊尋找能戰鬥的「元素賦形者」，一邊守護著與世界中心聯繫的「元素之源」。雖然很多戰時細節被列為最高機密，但從他們與「野性之聲」的合作就能看出，艾瑞爾軍對威脅總是從不妥協。最終，聯合陣線成功贏得薄明之戰，讓詛碼團徹底消失在大家眼前。\n\n■ 轉折 賦形晶引發的第二次革命：戰爭結束後，艾瑞爾軍決定推動轉型，裁撤不必要的軍事開支。這讓不少靠軍火吃飯的老闆們跳腳，乾脆轉入地下活動。但總督完全沒在怕，自戰時他便投入得意傑作「賦形晶」的研發，這項黑科技讓艾瑞爾城的技術再次飆升，直接甩開了那些舊勢力的糾纏，但也集結了許多積怨與不滿的隱藏勢力，在暗處蠢蠢欲動。\n\n■ 目標是星辰大海：雖然少了舊金主支持，但艾瑞爾軍轉而與最高學府「聚學舍」聯手。既然是阿爾提瑪創辦的學校，自然跟這位「徒弟總督」一拍即合，建立起互助互惠的緊密關係。現在，他們以宇宙發展為目的，於元素一族的「再契選」展開後，一同投入「星脈天軌」建造計畫，這個傾注所有的技術結晶，將在未來震撼整個星球，使人們的足跡得以踏足太空。`
       },
       {
         title: "野性之聲",
+      issue: 9,
         badge: "回聲殘響",
         bgImage: "images/VOICE.webp",
         rawText: `■ 起源 餘燼中的復興：「野性之聲」由人族的洛爾所創立。一切始於一場悲劇——洛爾與兒時玩伴高和親眼目睹家鄉在詛碼團的蹂躪下化為灰燼。在恩師五十嵐的指引與協助下，兩人踏上了漫長的復興之路。他們帶領倖存的村民北上跋涉，與來自各地的難民在北方大城的郊外匯合，齊心協力一磚一瓦地築起了新的故鄉「嵐光鎮」。\n\n■ 交替 從領袖到開拓者：憑藉著元素賦形者的身分以及重建家園的功績，鎮務最初由他們兩人共同代理。對於政務尚顯青澀的青年們，所幸有五十嵐在側輔佐，使鎮上的運作逐漸步入正軌。然而，隨著詛碼團的陰謀蔓延至其他大陸，使命感驅使兩人再度踏上旅程。為了專注於阻止破壞與戰火，他們將代管權正式移交，奔向更廣闊的世界。\n\n■ 轉型 跨越種族的連結：復興家園僅是野性之聲的原點。隨著腳步踏入尼爾桑大陸遇見狼人與貓族，並在艾瑞爾大陸結識亞爾克後，多樣的獸人族群拓寬了他們的視野。這個旅途徹底轉變了組織的核心目標：洛爾燃起了救助戰俘與野生生命的志向；高和則致力於與各個獸人部落建立外交紐帶。自此，「野性之聲」演變為連結人族與獸族的友善橋樑，並與艾瑞爾軍達成戰略結盟，共同對抗威脅世界的陰影。\n\n■ 律動 硝煙後的日常：當「薄明之戰」的硝煙散去，成員們終得以融入和平的日常。他們延續著友邦契約與野外救助，更迎來了前所未有的生活體驗：從經營溫馨的小餐館，到參與各項學術研究，甚至進入艾瑞爾城的最高學府「聚學舍」，體驗期待已久的校園生活。課餘之時，這群夥伴組成了樂團「荒野焰嵐」，透過演唱會與直播，將悸動化作音樂傳遍大陸。\n\n■ 亮點 火花四濺的雙門面：「野性之聲」的靈魂不只限於創始者。旅途中加入的克爾與亞爾克，儘管性格截然不同，卻成了不可或缺的戰友。兩人之間充滿張力的較勁——從起居時的瑣碎拌嘴、戰鬥中的默契配合，到樂團練習時的激烈互動——意外地成為大眾關注的焦點。這對個性鮮明的拍檔不僅是組織的活招牌，更讓大眾在提起野性之聲時，首先想到的便是這兩位充滿話題性的「門面」。\n\n■ 協作 守望森林的影子：除了在城裡忙碌的成員，在尼爾桑的狼人村那邊，新任村長克明與高翔也沒閒著。他們長期駐守在廣大的原始森林裡，不只把農耕技術帶給習慣狩獵的部族，還負責聯絡各地散居的不同獸族。在他們的努力下，原本各過各的獸人族群開始有了交集，像人族一樣頻繁地交流自家特有的技術與文化，讓彼此生活變得更加豐富。\n\n■ 未來的樣貌：從一開始單純重建家園，到現在同時發展醫援、外交、學術，甚至還玩起音樂，野性之聲目前的多樣發展，是連成員們自己都沒料到的。性格鮮明的夥伴們，分別在各自擅長的領域努力，使組織變得既熱鬧與多元。未來的他們也不打算停下腳步，會繼續帶著最初的那份熱忱，以聯合陣線的身分挑戰元素一族間的「再契選」之戰。`
       },
       {
         title: "對手",
+      issue: 8,
         badge: "回聲殘響",
         bgImage: "images/RIVAL.webp",
         rawText: `無論在「薄明之戰」的混亂中，或在追逐卓越領域的修練之路上，每個人心中或許都印著幾個名字——或許是渴望超越的競爭對象，也或許是命運而糾纏的宿敵。有時，一段僅因一時興起而綻放的因緣，便足以拉開長達數載的博弈序幕。\n\n■野性之聲 犬猿之仲的堅定默契：在野性之聲的陣容裡，克爾與亞爾克便是最鮮明的「夥伴兼對手」。他們隨洛爾出生入死，在無數冒險中磨礪出既相互嫌棄卻又信任的默契。這對冤家即便進入了聚學舍，依然不改拌嘴本色，甚至決定在學園祭的賽場上一較高下。或許，比起相敬如賓，這種火藥味十足的較勁模式，才是這對夥伴最自在的相處之道。\n\n■艾瑞爾軍 甜食硝煙下的日常較勁：在艾瑞爾軍中，領袖艾瑞爾與瓦奇瑪雖是袍澤，私底下卻熱衷於在各種瑣事上找對方「麻煩」。從偷吃對方剛買的甜點，到烘焙課上的手藝對決無處不是戰場。然而，身為「豐漁甘神教」教宗的瓦奇瑪，憑藉著對甜食的極致執念，至今在甜點對決中仍保持著完勝的輝煌紀錄。\n\n■詛碼團 反唇相譏中的戰友認同：身為詛碼團幹部的弗爾特與普洛特，其競爭則顯得更為凌厲。薄明之戰期間，兩人曾暗自較量摧毀村落的數量；儘管弗爾特習慣獨行，但憑藉著人造人不眠不休的體能優勢，戰績始終壓過率領小隊進行掃蕩的普洛特。\n\n即便在同一個組織內，兩人見面也少不了冷嘲熱諷，卻也在這種針鋒相對中，萌生出唯有戰友才能理解的奇妙認同。如今在聚學舍中，不斷進行的戰鬥對練，成了他們延續這段競爭情誼的日常。\n\n■上古元素 遺憾收場的昔日爭端：回溯至元素一族們的上古時代，無名與犺的關係雖蒙著一層迷霧，但據綠毛憶述，兩人的相處時刻亦充滿了較勁。最著名的莫過於「蘊華罐」之爭：儘管無名最後在澤里恩的協助下交出了驚人成果，不甘示弱的犺卻故意弄歪了罐中的擺飾，氣得無名跳腳。然而，那場在樹下由劫小弟見證的爭執，卻成了兩人關係徹底撕裂的導火線，最終使他們步向了永不相交的訣別之路。\n\n跨越了薄明之戰的烽火，走入契選之爭的混局，賈瑞斯的對手從阿爾提瑪轉變為劫，與宿敵交鋒的命運始終如影隨形，無疑是這一系列混亂的風暴眼。或許，他正是那位在權力與理想的夾縫中，總於不經意間招致敵意的領袖。\n\n無論是並肩作戰的夥伴，還是爭鋒相對的對手，這些交織的因緣始終環繞在眾人身側，共同譜寫出獨一無二的未來軌跡。`
       },
       {
         title: "崩川牛子",
+      issue: 7,
         badge: "回聲殘響",
         bgImage: "images/BON.webp",
         rawText: `荒野焰嵐於樂團較勁中全面潰敗，已宣告解散。\n\n……\n\n「你以為我是什麼人？我是那個為了再見重要之人一面、可以背叛全世界的『崩川牛子』啊！」\n\n「等等，今天是愚人節啊，他們還沒有解散！」看著信以為真的崩，嵐懶只好緊急和他說出真相。\n\n「啊？」崩猛然把手中的木棒往地上一摔，發出咚的一聲重響，隨後雙手抱著頭，發出一聲慘烈的悶哼。\n\n「無名！你這傢伙……你這傢伙的心到底是刻了什麼崩壞元素！竟然拿那種……那種聽起來這麼悲壯、這麼符合我責任感的台詞，來套在我這個身上搞笑！」\n\n崩氣得在原地轉圈，他現在只想找個地洞鑽進去。\n\n「噗哈個鬼啊！還笑!既然你這麼愛看『崩川牛子』搞笑，那以後對邦的時候，乾脆你就叫那個祥子出來幫你打太鼓算了！」\n\n……\n\n雖然夥伴間的鬧事不斷，但荒野焰嵐沒有放棄，也沒有解散！\n倒是有位豹飲豹食的太鼓手已經急著做出宣言了，看來崩也被騙得很徹底呢。`
       },
       {
         title: "美食",
+      issue: 6,
         badge: "回聲殘響",
         bgImage: "images/FOOD.webp",
         rawText: `■民以食為天：原本不需進食的元素一族，在獲得「賦形之身」後，也不得不開始面對飲食這件事。於是在奧法魯斯的指導下，他們從採集植物、到獵捕聚落附近誤入的迷途野獸，從零開始一點一滴摸索，逐漸發展出屬於元素一族風格的飲食方式。\n\n起初，他們對「味道」並沒有任何概念。五感與味覺器官，對過去的他們而言皆是陌生又新奇的體驗；再加上奧法魯斯本身偏向學者型的性格，對飲食的要求也僅止於「能吃即可」。於是，那段時期的料理可說是慘不忍睹——缺乏調味、毫無美感，只是單純將可食之物轉化為能量的手段。\n\n隨著對營養需求的理解加深，以及為了在貧瘠的「元素之源」異空間中長期保存食物，最早成熟的是乾糧的製作技術。而在戴爾莫格建立起屬於自己一族的軍隊後，戰士們對肉量與蛋白質的需求急遽上升，飲食問題也變得更加迫切。\n\n縱使族人之中有人能以權能「製造」出擬似肉類，也有像澤里恩透過培養作物取得植物性蛋白的來源，但「有食材」依舊並不等於「會料理」。很長一段時間裡，他們還是只吃著幾乎未經處理的原型食物。\n\n直到某一天，影在偷偷前往外界後，第一次嚐到了異族的料理。\n儘管他帶回來的只是一袋不起眼的小餅乾，卻徹底改變了一切。\n\n奧法魯斯憑著敏銳的嗅覺察覺到香氣，使本想獨佔品嘗的影只好將餅乾分給這位一族的大恩人。沒想到，這一口下去竟喚起了奧法魯斯深藏已久的鄉愁。自那之後，影便時不時替他返回故鄉「辦事」，也順帶將各種外界的小點心帶回聚落。\n\n經常看到奧法魯斯吃著陌生食物的賈瑞昂斯也很快察覺了異樣。他嚐過餅乾後，舌尖禮貌地感受到前所未有的味道與刺激，這才第一次體會到——原來進食，可以如此充滿感覺與樂趣。\n\n於是，他們開始要求奧法魯斯替制這個發明家繪製設計圖，開始動手打造鍋具與簡易炊具；作物的栽培也不再只追求能飽腹的類型，澤里恩也開始種植各式不同的辛香料。\n\n儘管初期在料理時經常出現烤焦、過生的失誤，但在不斷修正與嘗試之下，他們終於找到了屬於元素一族的獨特風味——粗獷、紮實，直接又明確的滿足感。若以我們所在世界的料理來比喻，就是偏向炭火快烤的風格，又或是以醃漬、滷製後再翻炒的肉品料理為主。\n\n當然，在這顆星球上生活的不只有元素一族。不同種族之間，也各自孕育出了獨特的飲食文化。\n\n在著名的三族友好條約簽訂之後，他們開始定期舉辦巡迴的夜市。那一夜裡，各族會端出最具代表性的料理，彼此較勁、販售、交流。\n\n人族擅長精緻的小點與耗時的佳餚，其中更有傳承近千年的招牌「風焰烤餅」；\n狼族以豪邁的炭烤與濃烈的野味料理，占據了香氣最霸道的一角；而貓族的攤位，則以新鮮的海產與調味精妙的醬料，牢牢吸引著挑剔的老饕駐足。\n\n不論是元素一族，還是這星球上的其他生靈種族，儘管文化與風格各相迴異，對美味的追求卻是共通的本能，使味蕾感到滿足是長遠追求的目標。`
       },
       {
         title: "信仰",
+      issue: 5,
         badge: "回聲殘響",
         bgImage: "images/OATH.webp",
         rawText: `在「一切」這顆星球上，各個種族皆有發展出專屬於自身的信仰形式，並與生活方式、歷史記憶與族群本性等緊密交織。\n\n以狼人一族為例，他們對信奉的狼神祈求狩獵時的平安與庇佑。族人於隱密的叢林深處設有專門用於祭祀的聖地，其中立著自古流傳的石碑，刻錄著歷代族人留下的知識與經驗。由於狩獵本就是狼人天性與日常的一部分，他們並未在村落中設立固定的祭拜場所，僅在狩獵祭典時，才由族長與狩獵頭領共同進入聖地，向狼神祈願，尋求指引與祝福。\n\n相較之下，貓族村對紅焰的信仰則顯得更加外顯而具象。他們在村中設立了多座石像與祭壇，亦保留著描繪紅焰傳說的山洞，以及座落於密林之中的古老遺跡。其中，那座山洞的壁畫尤為重要，敘述著紅焰擊退侵略者、守護村落的過往事蹟。\n\n貓族將紅虎神祇奉為靈魂的依歸，堅信祂即是神祕魔力的原初象徵。或許是血液中仍流動著古人驅動地脈的記憶，哪怕魔法早已湮滅於歲月，他們依然無法認同以元素為能量核心的現代體系。在強烈的排斥感下，他們內心深處仍緊抓著對玄學與神祕力量的執念，未曾真正放下那份幻想。\n\n人類的信仰則顯得相對分散而多變。紅焰的傳說不僅流傳於尼爾桑大陸，在嵐光大陸亦存在著鮮為人知的遺跡，甚至伴隨著紅焰出沒、顯靈的零星傳聞。然而，無論是地點抑或傳聞本身都難以考證，因此鮮少有人會前往那些遺跡進行實際的信仰活動。\n\n各地雖仍保有不同神祇的信仰，但在阿爾提瑪救世傳說流傳之後，人類的信仰逐漸趨於統合。隨之而生的，是以阿爾提瑪與金龍「篤識」為核心的教派。\n\n在無數傳說與記載中，阿爾提瑪始終與象徵知識的金龍相隨，為世人指引發掘元素結晶的神諭契機。在祂們的關鍵啟示下，凋零的生態循環得以扭轉，文明更因這種強大物質的出現而突飛猛進。最終，那原本散布各處的元素實驗室，在知識與資源的匯聚下，共同整合、締造了艾瑞爾大陸上繁榮的高科技聯合都市。\n\n隨著篤識教派的壯大，人們邀請當代最出色的雕刻家，為阿爾提瑪與金龍各自打造巨大的祭祀雕像。由於這些雕像同時具備宗教與歷史價值，最終一同存放於嵐光城的博物館中，至今仍有教徒每日前往朝拜與禱念。\n\n在正式體系之外，現代信仰的形式顯得更為平易近人。例如以瓦奇瑪為首的「豐漁甘神教」，便將漁獲豐收與甜點藝術趣味地結合在一起。然而，追隨者們對尋求味蕾上的啟發似乎遠比祈福更感興趣。據傳，霜糖紗母也曾受過豐漁甘神教那生動形象的點撥，從中汲取了不少甜點設計的靈感。\n\n不管是由於對生存的渴望，還是對族群的守護，這些信仰最終都成為了各族解讀世界的視角，以及漫長歲月中與內心深度對話的出口。`
       },
       {
         title: "節日",
+      issue: 4,
         badge: "回聲殘響",
         bgImage: "images/DAYS.webp",
         rawText: `在無盡元素的世界裡，節慶的存在因族群而異。各族對時間的感知、對自然的回應不同，慶祝的日程與形式也隨之分歧。\n\n然而，仍有幾個時節，是所有族群共同迎來的節日——冬日的新年慶、春日的賞花祭、夏日的避暑慶典，以及秋日的收穫節。\n\n以狼人族而言，他們在這些共同節日之外，仍保留著象徵血脈與本能的狩獵祭；在接觸農耕文化後，也逐漸發展出屬於自己的收穫祭，並廣邀尼爾桑的其他獸族共襄盛舉，使其成為少數跨族交流最為熱鬧的慶典。\n\n貓族則在夏季額外舉辦紅焰祭。那是一段以火焰、舞蹈與崇敬為核心的節日，使得貓族的夏日慶典時程格外鬧騰。\n\n人族是額外節日最多的一族。除了季節性的慶祝外，尚有建城日、邦交日、勞動節、兒童節等各式紀念日，節日承載著歷史、制度與集體認同，顯得多元又繁複。\n\n至於元素一族，在接觸身為人類的奧法魯斯之後，也逐步建立起屬於自己的節日體系。儘管元素之源的季節變化看似只有極寒與酷熱兩種，賦形者們仍為族人安排了幾個能夠放鬆心緒的日子。\n\n例如在夏天的「淬戰週」——隸屬於戴爾莫格麾下的戰士們，會在特定時期離開部落，展開為期整週的集訓與實戰磨合。\n\n也有如冬天的「承契日」——族人若有珍視之人，便會在那段時間贈與禮物；若是親手製作，更被視為心意與連結的象徵。\n\n這些節日不為疆界與種族所限，在漫長的歲月中反覆低鳴，提醒眾生於奔流不息的時間裡暫緩腳步。人們得以回望、並肩，將無法以言語訴說的情感悄然封存於共享的記憶之中，成為日後仍會在心底回響的殘響。`
       },
       {
         title: "夥伴",
+      issue: 3,
         badge: "回聲殘響",
         bgImage: "images/PART.webp",
         rawText: `在亞爾克（阿風）仍是野獸之身，奔馳於艾瑞爾大陸自然保留區時，他曾與一群同族夥伴們並肩生活。\n\n——那是一段自由而純粹的時光，他們彼此依賴，在荒野與森林交織的天地間生存、奔跑著。\n\n狩獵時，他們分工明確。亞爾克負責驅趕獵物，其餘同伴則伏擊包抄。獵物倒下後，他們便一同分享成果，信任與默契是他們最堅固的連結。\n於夕陽將天空染成金色之時，他們會在草原上競速，朝著遠方的丘陵奔去。\n在滿月之夜，他們會一同仰首對月嚎叫，將自豪與嚮往盡數傾訴於夜空。嚎聲散去後，他們便靜靜依偎入睡。\n\n——那時的亞爾克從未料想過，自己會有孤單而絕望的一刻。\n\n詛碼團及弗爾特的出現終結了這個生活。他們無視自然的保護法令，摧毀了他們的家園。部分同伴死於襲擊，倖存者則被引誘至陷阱。被鎖鏈束縛的亞爾克，第一次真正感受到被壓制的絕望與屈從。\n\n——實驗室的日子裡，他不再是生命，只是被操控的實驗體。\n\n提及阿爾提瑪主導的「創造元素使用者」實驗，那是一場披著「避免世界危機」之名所進行的殘酷計畫。理想被包裝成正義的旗幟，卻在背後堆疊無數生命的犧牲。人造人弗爾特的誕生，正是這場實驗最扭曲的產物之一——他的內心也在那樣的環境中被逐步侵蝕與汙染，最終化為那個時代憤怒與黑暗的具象存在。\n\n但實驗也帶來了其他「成果」。他們獲得了遠超常理的權能，掌握了足以撼動世界的元素之力。而他們身體的構成也被徹底改變，進而成為元素一族賦形者的一員。\n\n亞爾克撐過實驗並趁著契機逃離後，在力竭之時被路經的野性之聲夥伴救助、相遇，也獲得了新的暱稱稱呼。但儘管如此，於往後的夜晚當阿洛沉沉入睡時，阿風仍常獨自蜷縮在角落，回憶昔日與變革的往態，使內心反覆掙扎。他渴望放下恐懼，渴望相信自己能夠駕馭被強加的元素力量，也渴望相信自己依然能再度建立情感連結。\n\n如果他的野獸夥伴們仍然活著，也撐過了那段暗無天日的實驗歲月的話，那麼此刻的他們，或許正能與阿風繼續一同奔徜在這個人類與獸人交織而成的世界裡，成為「野性之聲」的一員。或許，他們會在任務結束後並肩而坐，分享戰果、酒水與片刻的安穩；或許，在喧鬧與笑聲停歇之後，他仍能看見那幾張熟悉的睡貌，就像過去在草原與月光下那樣無需言說的理解。\n\n直到如今的夜晚，阿風偶爾仍會夢回那段與同伴相依為命的時光。夢境總是溫暖而真實，卻也在甦醒後顯得殘酷。\n\n——因為他比誰都清楚，那樣的世界早已不復存在。\n\n然而在被新的邂逅拉回現實、拯救出深淵之後，他再度擁有了能與自己舉杯同飲的夥伴。縱使他對克爾的行事風格仍懷抱著不少成見與微詞，縱使言語間依舊帶著遲疑與防備，但在並肩作戰與一次次生死交錯中累積起來的情誼與相處，早已悄然填補了他內心深處那塊無法言說的空缺。讓那傷口不再滲血，讓他終於能在黑夜裡，安穩地呼吸。\n\n內心終於被填補上缺失的那一刻，命運卻也悄悄為他鋪上了新的試煉。但可以確定的是——若是為了守護如今陪在他身旁夥伴，亞爾克必定會毫不猶豫地踏入險峻的局面之中。\n\n——儘管前方是萬丈波瀾，他也會選擇向前邁進。`
       },
       {
         title: "面貌",
+      issue: 2,
         badge: "回聲殘響",
         bgImage: "images/FACE.webp",
         rawText: `■在最初的構想中，艾瑞爾原本是「詛碼團」的一員。：身為一位追求知識的學者，他本想趁著戰亂四起、秩序崩解之時，趁此蒐集世界各地關於「元素」的各種情報，\n但隨著時間過去，他也逐漸察覺詛碼團的行動已偏離了研究的初衷。\n於是在某兩位重要人物的引導下，他終於自沉淪的深淵中被拉回，並決心與他們並肩一同對抗曾經效力過的組織，為自己的錯誤贖罪。\n在脫離詛碼團後，艾瑞爾隨即於北方大陸建立根據地，並全力推動「裏網」的建設，\n為了抵禦來自其他強大元素勢力的威脅，還創立了聚學舍廣招人才。\n\n■關於「裏網」：熟悉資訊網路的讀者應該都知道，「裏網」一詞原意是指封閉不與外對接的小型網路系統，或是一個難以被外界直接連接的神秘黑暗領域。\n那麼，為何在《無限元素》的世界中，「裏網」卻成為橫跨整個星球的網際體系？\n\n原因有三\n1.原初概念的小型網路：裏網在最初設定中僅僅覆蓋一座孤島的範圍而已，角色「弗爾特」正是從那個早期版本的裏網誕生。\n\n2.宏觀的「封閉世界」：若將視野拉至宇宙尺度，即使整個星球的資訊流通無礙，對宇宙而言它依然只是一個孤立、未與外界連接的「封閉網路」。\n\n3.源於元素一族的「意識流」：在本傳中，細心的讀者可能早已察覺——裏網的核心正是以元素一族的「意識流」為基礎所重構而成。\n意識流原是他們之間進行溝通的封閉連結體系，因此才有了「裏網」之名。\n\n此外，除了現行的裏網，現今故事中仍存在幾個與「意識流」相關的空間：其一是元素漩渦的意識流——阿洛等人在「薄明之戰」中與詛碼決戰的場域；\n另一個則是必須藉由艾瑞爾的斷元素權能，切開裂隙才能抵達的神祕空間。\n\n■關於「聚學舍」：在現行版本中，聚學舍是象徵知識與理性的學府，同時兼是培養元素使用者的最高學術中心。\n然而在最初的版本裡，它卻並非是如此理想化的地方。\n那時的聚學舍，其實是由艾瑞爾建立的鬥技與實驗場——一處用以鍛鍛、甚至強制培育戰鬥人才的場所。\n\n最早的故事中，與詛碼團互相對立的是洛爾所成立的嵐光大陸復興組織。\n彼時的艾瑞爾屬第三勢力，且與洛爾等人並非組成同盟。\n在某個空隙之際，洛爾與克爾兩人被迫與原本的夥伴分離，進入聚學舍接受「訓練」，經過漫長歲月後才得以脫離，並於走在艾瑞爾大陸的荒野時，與實驗中逃脫的亞爾克相遇。\n這段原本屬於舊版本的重要劇情，最終經過多次改編與整合，成為今日《無限元素》本傳故事的序章基石。\n\n在現行版本的《無限元素》中，艾瑞爾的人類外貌雖延續了我最初的設定，但他的立場卻從故事開端便與詛碼團分立為敵。\n然而我也希望讓他脫離舊有的嚴肅框架，於是替他增添了小山貓的獸人形態。希望這樣的改動，能讓他在冷靜與理性之外多幾分玩心與中二氣質，而不只是象徵智慧的代表。\n原本的艾瑞爾在劇情中就是極具影響力的核心人物，而在本傳「再契選」的故事篇章裡，讀者將逐步看見艾瑞爾軍與元素一族對於政治、經濟、軍事與社會各層面的影響\n不同以往過去我所設定，以及薄明之戰的單純戰鬥故事，元素一族對這顆星球上所有生靈所帶來的改變與衝擊，也將一點一滴浮現於眾。`
       },
       {
         title: "假如",
+      issue: 1,
         badge: "回聲殘響",
         bgImage: "images/IF.webp",
         rawText: `■假如洛爾是獸人族的話，他會是什麼樣的面貌？故事又會如何隨之發展？：在最初構思《無限元素》時，整個世界的骨架、文化與社會秩序，皆以「人類」為核心而延伸。\n我一開始想描繪的是各族的人們在面對惡黨與混沌時的脆弱與奮起的勇氣，所以不論是洛爾、克爾，還是阿風，他們的關係、矛盾與成長軌跡，都深深地被「人性」這個主軸所牽繫著。\n\n然而，當我接觸並沉浸獸人文化的世界後，我也開始好奇——如果洛爾是個獸人，那他會是什麼樣子的角色？\n\n若讓洛爾化為獸人，在我的心目中他應該會屬於思考沉穩、重視情義的犬族。他的眼神或許仍帶著溫和與堅定，但會更多了幾分野性氣息。\n但這勢必也會讓最初敘事的重心產生偏折。\n\n舉例來說，克爾對洛爾的矛盾情感本是建立在人類與非人類之間的隔閡上。他曾傷害了洛爾，卻又因洛爾作為人類的包容與理解而感到愧疚及動搖。\n如果洛爾也是獸人，原本這份跨種族的情誼就不再有意義，克爾的自我掙扎將變成一個無解的結。\n至於阿風——這個溫順卻又燃著烈火般渴望的他——若面對的是同為犬族的洛爾，他的依附也會隨其改變。原本那份敬慕與依附並行的情感，會變成更對等、接近戰友的羈絆，卻也會使他想被引領的希求無處可去。\n\n這樣的故事或許將有另外的發展方式，但同時也將會讓我原本心目中的《無限元素》世界變得截然不同，所以我仍選擇讓他是最初設定時的人類樣貌。\n雖說如此，這樣的洛爾真有可能出現在我們面前嗎？抑或他只會存在於某個未被書寫的平行時空裡？一切都還是未知數……`
@@ -2331,7 +2394,7 @@ body.browsing #stage{visibility:hidden}
 
       return {
         title: item.title,
-        isNew: item.isNew, order: item.order, series: item.series, follow: item.follow, synopsis: item.synopsis, thumb: item.thumb,
+        isNew: item.isNew, issue: item.issue, series: item.series, follow: item.follow, synopsis: item.synopsis, thumb: item.thumb,
         badge: item.badge,
         bgImage: item.bgImage,
         story: storySteps
@@ -3008,6 +3071,8 @@ function exitCatalog(){
  }else closeChapterModal();
 }
 function openChapterModal(){
+ const concert=document.getElementById('music-stage-iframe');
+ if(concert)concert.contentWindow?.postMessage(JSON.stringify({event:'command',func:'pauseVideo',args:[]}),'https://www.youtube-nocookie.com');
  if(isAuto)stopAuto();
  hideChapterCompleteExit();
  if(!entranceOnly)currentModalTab=activeMusicItem?'flame':tabFor(chaptersData[currentChapterIndex]);
@@ -3041,10 +3106,11 @@ function catalogHeading(text){
 function catalogRow(ch,idx,resume=null){
  const button=document.createElement('button');
  button.className='chapter-card story-row';button.dataset.chapter=ch.title;
+ if(resume)button.dataset.bookmark='true';
  const current=!entranceOnly&&!activeMusicItem&&idx===currentChapterIndex;
  const cover=document.createElement('img');cover.alt='';cover.width=142;cover.height=80;
  const file=ch.thumb||ch.bgImage||ch.story[0].bgUrl;
- if(file){
+ if(file&&!resume){
     cover.loading='lazy';cover.decoding='async';
     const fallback=previews[file]||'';
     if(fallback)cover.style.backgroundImage='url("'+fallback+'")';
@@ -3079,20 +3145,20 @@ function catalogRow(ch,idx,resume=null){
  }else document.getElementById('chapter-list').append(button);
 }
 function renderStories(){
- const all=chaptersData.map((ch,idx)=>({ch,idx}));
- const items=all.filter(({ch})=>tabFor(ch)===currentModalTab);
+ // 首頁直連以原始陣列為準。只有目錄用上架順序，讀完依 follow 接續故事。
+ const items=chaptersData.map((ch,idx)=>({ch,idx,issue:ch.issue??(chaptersData.length+idx)}))
+   .filter(({ch})=>tabFor(ch)===currentModalTab)
+   .sort((a,b)=>b.issue-a.issue||b.idx-a.idx);
  const saved=readPosition();
- if(entranceOnly&&saved)catalogRow(chaptersData[saved.idx],saved.idx,saved);
- if(currentModalTab==='echo'){items.forEach(({ch,idx})=>catalogRow(ch,idx));return}
- const groups=new Map();
- for(const row of items){
-   const group=row.ch.series||(row.ch.badge==='無盡軌跡'?'無盡軌跡・本傳回顧':'主題進展');
-   if(!groups.has(group))groups.set(group,[]);
-   groups.get(group).push(row);
+ if(entranceOnly&&saved&&tabFor(chaptersData[saved.idx])===currentModalTab){
+    catalogRow(chaptersData[saved.idx],saved.idx,saved);
  }
- for(const [name,rows] of groups){
-   catalogHeading(name);
-   rows.sort((a,b)=>(a.ch.order||0)-(b.ch.order||0)).forEach(({ch,idx})=>catalogRow(ch,idx));
+ let group='';
+ for(const {ch,idx} of items){
+   const heading=ch.series||(ch.badge==='無盡軌跡'?'無盡軌跡・本傳回顧':ch.badge);
+   if(currentModalTab==='theme'&&heading!==group)catalogHeading(heading);
+   group=heading;
+   catalogRow(ch,idx);
  }
 }
 function showChapterCompleteExit(){
@@ -3452,11 +3518,38 @@ function finishTyping(){
       }
     }
 
+    // 使用原圖尺寸計算印記位置，不重製圖片。
+function signArtwork(viewId,source,backup){
+ const holder=document.getElementById(viewId);
+ const picture=holder.querySelector('.art-source');
+ holder.removeAttribute('data-failed');
+ const resize=()=>{
+   if(picture.naturalHeight>0)holder.style.setProperty('--photo-ratio',picture.naturalWidth/picture.naturalHeight);
+ };
+ picture.onload=resize;
+ picture.onerror=()=>{
+   if(backup&&backup!==picture.getAttribute('src')){
+     picture.src=backup;backup=null;
+   }else holder.dataset.failed='';
+ };
+ if(source){
+    if(picture.getAttribute('src')!==source||!picture.naturalWidth)picture.src=source;
+    if(picture.complete&&picture.naturalWidth)resize();
+ }else if(backup)picture.src=backup;
+ else holder.dataset.failed='';
+}
+
+
     function toggleVnUI(e) {
       if (e) e.stopPropagation();
       
       // 🌟 直接切換隱藏狀態，音樂不斷開、面板保留
       const isHidden = document.body.classList.toggle('vn-ui-hidden');
+      if(isHidden){
+        if(isAuto)stopAuto();
+        const fullArt=activeMusicItem?.bgImage||getCurrentStory()[currentStepIndex]?.bgUrl;
+        signArtwork('stage-view',fullArt,previews[fullArt]);
+      }
       const dialogueBox = document.getElementById('dialogue-box');
       const footerBar = document.getElementById('dialogue-outer-footer');
       const musicPanel = document.getElementById('music-stage-panel');
@@ -3581,7 +3674,7 @@ function finishTyping(){
             const vid = (item.embedUrl.match(/embed\/([^?]+)/) || [])[1] || '';
             const sc = document.createElement('div');
             sc.className = 'shorts-card';
-            sc.innerHTML = `<div class="shorts-thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${vid}/hqdefault.jpg" alt=""><span class="shorts-badge">Shorts</span></div><div class="shorts-title">${item.title}</div>`;
+            sc.innerHTML = `<div class="shorts-thumb"><img loading="lazy" onerror="this.onerror=null;this.src=\'images/tempest.webp\'" src="https://i.ytimg.com/vi/${vid}/hqdefault.jpg" alt=""><span class="shorts-badge">Shorts</span></div><div class="shorts-title">${item.title}</div>`;
             sc.onclick = (e) => { e.stopPropagation(); goSong(item); };
             shortsWrap.appendChild(sc);
             return;
@@ -3593,7 +3686,7 @@ function finishTyping(){
               <div class="chapter-card-title">${item.title}</div>
               <div style="font-size:.92rem;color:var(--dim);margin-top:4px;">${item.desc}</div>
             </div>
-            <div class="chapter-card-badge">播放</div>
+            <div class="chapter-card-badge">開啟</div>
           `;
           card.onclick = (e) => {
             e.stopPropagation();
@@ -3612,7 +3705,58 @@ function finishTyping(){
       listEl.scrollTop=0;
     }
 
-    // 啟動荒野焰嵐音樂模式（隱藏對話框、切換背景為 tempest.webp、開啟 YouTube 與歌詞判定、重置捲軸）
+    // 選曲時保留歌曲資訊與歌詞，按下播放才換成 YouTube 原生播放器。
+    function removePerformance(){
+      const video=document.getElementById('music-stage-iframe');
+      if(video){video.onload=null;video.remove()}
+      document.getElementById('view-stage').hidden=false;
+    }
+    function prepareCover(song){
+      removePerformance();
+      const poster=document.getElementById('song-cover');
+      const art=document.getElementById('song-picture');
+      const id=new URL(song.embedUrl).pathname.split('/').pop();
+      const kind=song.type==='shorts'?'Shorts':song.type==='music'?'音樂':'MV';
+      document.getElementById('cover-action').textContent='播放 '+kind;
+      poster.setAttribute('aria-label','播放'+song.title+' '+kind);
+      const link=document.getElementById('watch-youtube');
+      link.href='https://www.youtube.com/watch?v='+encodeURIComponent(id);
+      link.setAttribute('aria-label','在 YouTube 觀看'+song.title);
+      const alternative=song.bgImage||'images/tempest.webp';
+      art.src=alternative;
+      const still=new Image();
+      still.onload=()=>{if(activeMusicItem===song&&still.naturalWidth>=320)art.src=still.src};
+      still.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
+      poster.hidden=false;
+    }
+    function startPerformance(){
+      const song=activeMusicItem,cover=document.getElementById('song-cover');
+      if(!song||cover.hidden||readerClosed)return;
+      const url=new URL(song.embedUrl);
+      url.searchParams.set('autoplay','1');
+      url.searchParams.set('playsinline','1');
+      url.searchParams.set('enablejsapi','1');
+      const player=document.createElement('iframe');
+      player.id='music-stage-iframe';
+      player.title='荒野焰嵐 '+song.title;
+      player.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+      player.allowFullscreen=true;
+      player.referrerPolicy='strict-origin-when-cross-origin';
+      player.src=url.href;
+      player.onload=()=>{
+        const send=payload=>{if(player.isConnected)player.contentWindow?.postMessage(JSON.stringify(payload),url.origin)};
+        send({event:'listening',id:player.id});
+        const volume=()=>send({event:'command',func:'setVolume',args:[45]});
+        volume();setTimeout(volume,800);
+      };
+      cover.hidden=true;
+      document.getElementById('view-stage').hidden=true;
+      cover.after(player);
+      player.focus({preventScroll:true});
+      window.parent.postMessage({type:'PAUSE_MAIN_BGM'},'*');
+      gtag('event','VN_Music_Play',{item_id:song.id,item_name:song.title,source:'cover'});
+    }
+
     function launchFlameMusicMode(musicItem) {
       const _panel=document.getElementById('music-stage-panel'); if(_panel) _panel.classList.toggle('shorts-mode',(musicItem.type||'')==='shorts');
       if (isAuto) stopAuto();
@@ -3636,18 +3780,12 @@ function finishTyping(){
       if (dialogueBox) dialogueBox.style.display = 'none';
       if (footerBar) footerBar.style.display = 'none';
 
-      // 2. 注入 YouTube 連結與標題資訊
+      // 2. 選曲時先顯示封面，按下播放再載入播放器。
       const titleEl = document.getElementById('music-stage-title');
       const descEl = document.getElementById('music-stage-desc');
-      const iframeEl = document.getElementById('music-stage-iframe');
-      if (titleEl) titleEl.innerText = musicItem.title || '';
-      if (descEl) descEl.innerText = musicItem.desc || '';
-      if (iframeEl) {
-        iframeEl.src = musicItem.embedUrl || 'about:blank';
-        // 將 YouTube 音量壓到 45，與 BGM 音量接近，避免 MV 突然大聲
-        const setYtVolume = () => { try { iframeEl.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'setVolume', args: [45] }), '*'); } catch (e) {} };
-        iframeEl.onload = () => { setYtVolume(); setTimeout(setYtVolume, 800); setTimeout(setYtVolume, 2000); };
-      }
+      titleEl.textContent=musicItem.title;
+      descEl.textContent=musicItem.desc||'';
+      prepareCover(musicItem);
 
       // 3. 歌詞動態判定（純音樂無歌詞時自動隱藏右側框，換歌時捲軸強制置頂）
       const lyricsBox = document.getElementById('music-stage-lyrics');
@@ -3684,12 +3822,12 @@ function finishTyping(){
       document.querySelector('[onclick="openLogModal()"]').hidden=false;
 
       const musicPanel = document.getElementById('music-stage-panel');
-      const iframeEl = document.getElementById('music-stage-iframe');
+      removePerformance();
       const dialogueBox = document.getElementById('dialogue-box');
       const footerBar = document.getElementById('dialogue-outer-footer');
 
       if (musicPanel) musicPanel.style.display = 'none';
-      if (iframeEl) iframeEl.src = 'about:blank';
+
       
       // 正常關閉音樂面板時，恢復顯示對話框與底欄
       if (dialogueBox) dialogueBox.style.display = 'flex';
@@ -3732,6 +3870,7 @@ function finishTyping(){
 
       // 1. 處理來自 YouTube 播放器的狀態（影片播放完畢時，通知首頁恢復背景音樂）
       if (typeof e.data === 'string') {
+        if(e.source!==document.getElementById('music-stage-iframe')?.contentWindow||e.origin!=='https://www.youtube-nocookie.com')return;
         try {
           const ytData = JSON.parse(e.data);
           // info === 0 代表 YouTube 影片播放完畢 (ENDED)
@@ -3874,7 +4013,6 @@ function resetToDefaultMode(){enterReader('latest','default')}
   "images/bg_run.webp": "data:image/webp;base64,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",
   "images/bg_school.webp": "data:image/webp;base64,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",
   "images/HISTORY.webp": "data:image/webp;base64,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",
-  "images/GS.webp": "data:image/webp;base64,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",
   "images/BIRTH.webp": "data:image/webp;base64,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",
   "images/OC.webp": "data:image/webp;base64,UklGRnwGAABXRUJQVlA4WAoAAAAgAAAAfwAAVAAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDggjgQAAPAfAJ0BKoAAVQA+/W6tUKsmJCKrVpyhYB+JZWsJWiwuNttQ5Az9YiqQqp448EVjf76Ek/c/MMPCZe/QngSYzcm+ErFmKIohuW0u15rvmToD6CglHMtNbXeUVr7uJz+maXYHravxY/wNT+DnFVOGfpFgj6A+EFj0mysdG15IkqZyf4FECvhVoMgB2wO45zkCU7WIWvjtZWFCEwV3ak6hY0Ahm0w4saChrySDrD3HtLHtk2yqRigeYLN/jmk6G7Ccbh9u3TGEKl3mcA+c+GQMcvCjpYO2Ra501wu6oGEoJDXzCrr/fsocAY3H8t826ma2B6ktl0NTbYeovb+M+XUd/7P30hvZsuJ1AAD+8KAM9M7sZWKGCCj1hIm9Oyv5purSASFfYxPzqDR4xJsR039SwW7nvU09b7XXNuoBzNJWf6kOF0MHJIdynIZDfHAkpVUKJjlpfxh5S2dOXaDe5YyKHdaMxnEg/Aw+5cqvOjZSJp0AZHt4OPy3V9rJLyR4i2ItTZV3cB3PQPIh2bmfX8YFDbikGkhMTuz2YYr0O9pu+QAltEyoGeHxnvJllcJRvRbaIm0IQ7dk5w2wCZ1rb5eGJgCxCQckT//2ji0jLOzFsQfrdWrQEoQyWUccK6vKiXUgB2rMjR5ZDeUuD2Fg8B015ovo6tDmF5Y6VZiwlDNQXlGyOleLrNAIJAMntAthYNfVlSO7ImCWC3MhMlHdHvojX3zBTcl4r5TjXnKrQKbJyqRG/yBAsnKF17JiIDy1gyF8jP4Lad2x+Px2TIXVyguMnkMClMstAK8jy1+dRYuGqrqmpk6q6/gTA8wcoil0da8toWlAzLL8p9jU7YecQbdf/OruB1of72suyYn/dplbkzILTGjQ20bjkYlsKRLz0xYmp5gh5AfNxHc2ZMXn648iA1oATFbdL2MFuAZ9wVl7HoYWBxPLRO92YH41klxGbPe5Wt2GOOwwjjs3htOlAK05i8TX9xog1/64qvtcNsZiuOjJp9ErWUWGdkJFWC4+JnTFdUXRzR33F4x2wE/Ba8YvXZhlVLdFIvcLfTOxFr/CVHQDaMttC6aaLl6sF9VGzNPFKzM3stU/KMLYv/TDqHGgtzD5teyaERBi5p+Hv4DTviEscq1UTn6Fo4nXx1J8zHmilxoaJ7IKLZhm6ewMQ1xGOSTGxxr+eQyQlZ5xncaRKNU1GaXN0YFbJ8hHRkJXE8u0x6aBsS+dijrX1igWaqzQC56Aj/jtG4PN7ewKaIZVkScRGVXcompR5BxcXw8Ajlv+9qln3NcN004YTzs1mwB+mx9WROfNkG/3AIng/UgxgL8lbs0FRHDefgPSML/XoVRGUCCGGXL1ESrciUrwEtQZy8KzLtPhfxtZqjD0MdgyfNyeC8XFjY2NT8kbxOBfgkfK0ORNCbVlNBuSLd2RXnJuGGHtfVUptP4DqUc96I8uEfLNnIwFPgQVlgxRvTKU2MhrnRcP+ZoLQGGcw2CQGMxfKwdKgDJ5vYLdS7a5UR4wNdXBNXRFom+74/zaVLrw/yZiTGS8aW0pIm5EXAcdQAAA",
   "images/ZOMATAN.webp": "data:image/webp;base64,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",
