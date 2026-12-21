@@ -26,10 +26,23 @@
     <meta name="twitter:description" content="探索全體角色關係圖譜與三大陸地理脈絡，點擊節點查看角色與羈絆。">
     <meta name="twitter:image" content="https://rhoxdra.github.io/intro/images/og-banner.webp">
     <style>
+/* 《無限元素》共用配色。直接修改下面六個顏色可套用於首頁、選篇和閱讀介面。
+   首頁插畫只需替換 images/background.webp。 */
+:root{
+  --gold:#ff974d;       /* 主要按鈕、選取狀態與 NEW */
+  --pale:#ffc783;       /* 暖色高光 */
+  --ink:#100e0e;        /* 最深底色 */
+  --panel:#211b19;      /* 選單與面板 */
+  --paper:#fff3e4;      /* 主文字 */
+  --dim:#d9c9bd;        /* 次要文字 */
+  --line:color-mix(in srgb,var(--paper) 20%,transparent);
+}
+
+
         * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            background-color: #151314; color: #ede5d8; overflow: hidden; width: 100vw; height: 100vh;
+            background-color: var(--ink); color: var(--paper); overflow: hidden; width: 100vw; height: 100vh;
             position: relative;
         }
 
@@ -58,115 +71,115 @@
 
         /* 頂部標題與模式切換按鈕 */
         .header-title-box { position: absolute; top: 20px; left: 24px; z-index: 10; pointer-events: none; }
-        .main-title { font-size: 1.8rem; font-weight: 800; color: #e07b46; letter-spacing: 2px; text-shadow: 0 0 20px rgba(224, 123, 70, 0.6), 0 2px 4px rgba(0,0,0,0.8); }
-        .sub-title { font-size: 0.85rem; color: #d6cbbe; margin-top: 4px; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.8); }
+        .main-title { font-size: 1.8rem; font-weight: 800; color: var(--gold); letter-spacing: 2px; text-shadow: 0 0 20px color-mix(in srgb,var(--gold) 60%,transparent), 0 2px 4px rgba(0,0,0,0.8); }
+        .sub-title { font-size: 0.85rem; color: var(--dim); margin-top: 4px; letter-spacing: 1px; text-shadow: 0 2px 4px rgba(0,0,0,0.8); }
 
         .view-switch-box {
             margin-top: 10px; pointer-events: auto; display: flex; gap: 8px;
         }
         .view-btn {
-            background: rgba(30, 24, 23, 0.85); border: 1px solid rgba(224, 123, 70, 0.4);
-            border-radius: 6px; padding: 6px 14px; font-size: 0.82rem; font-weight: 700; color: #d6cbbe;
+            background: color-mix(in srgb,var(--panel) 85%,transparent); border: 1px solid color-mix(in srgb,var(--gold) 40%,transparent);
+            border-radius: 6px; padding: 6px 14px; font-size: 0.82rem; font-weight: 700; color: var(--dim);
             cursor: pointer; backdrop-filter: blur(8px); transition: all 0.2s ease;
             box-shadow: 0 4px 12px rgba(0,0,0,0.4);
         }
-        .view-btn:hover { color: #ede5d8; border-color: #e07b46; }
+        .view-btn:hover { color: var(--paper); border-color: var(--gold); }
         .view-btn.active {
-            background: linear-gradient(135deg, #e07b46 0%, #c96532 100%);
-            color: #151314; border-color: #f5a623; box-shadow: 0 0 15px rgba(245, 166, 35, 0.5);
+            background: linear-gradient(135deg, var(--gold) 0%, #c96532 100%);
+            color: var(--ink); border-color: var(--gold); box-shadow: 0 0 15px rgba(245, 166, 35, 0.5);
         }
 
         /* 座標顯示面板 */
         .coords-box {
             position: absolute; top: 20px; right: 24px; z-index: 10;
-            background: rgba(21, 19, 20, 0.88); border: 1px solid rgba(224, 123, 70, 0.35);
+            background: color-mix(in srgb,var(--ink) 88%,transparent); border: 1px solid color-mix(in srgb,var(--gold) 35%,transparent);
             border-radius: 8px; padding: 8px 12px; backdrop-filter: blur(8px);
-            font-size: 0.8rem; font-family: monospace; color: #f5a623; pointer-events: none;
+            font-size: 0.8rem; font-family: monospace; color: var(--gold); pointer-events: none;
             display: flex; flex-direction: column; gap: 4px; text-align: right;
             box-shadow: 0 4px 12px rgba(0,0,0,0.5);
         }
         .coords-item { display: flex; justify-content: space-between; gap: 12px; }
-        .coords-label { color: #d6cbbe; }
+        .coords-label { color: var(--dim); }
 
         /* 地理圖層控制面板 (僅在地理模式顯示) */
         .layer-panel {
             position: absolute; top: 85px; right: 24px; z-index: 10;
-            background: rgba(21, 19, 20, 0.92); border: 1px solid rgba(224, 123, 70, 0.35);
+            background: color-mix(in srgb,var(--ink) 92%,transparent); border: 1px solid color-mix(in srgb,var(--gold) 35%,transparent);
             backdrop-filter: blur(10px); border-radius: 8px; padding: 14px 18px;
-            font-size: 0.8rem; color: #d6cbbe; box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+            font-size: 0.8rem; color: var(--dim); box-shadow: 0 10px 25px rgba(0,0,0,0.6);
             max-width: 220px; transition: opacity 0.3s ease;
         }
         .layer-panel.hidden { display: none; }
-        .layer-panel div.panel-title { font-weight: 700; color: #e07b46; margin-bottom: 8px; letter-spacing: 1px; border-bottom: 1px solid rgba(224, 123, 70, 0.3); padding-bottom: 4px; }
-        .layer-panel label { display: flex; align-items: center; margin-bottom: 6px; cursor: pointer; color: #ede5d8; }
-        .layer-panel label:hover { color: #f5a623; }
-        .layer-panel input { margin-right: 8px; accent-color: #e07b46; cursor: pointer; }
+        .layer-panel div.panel-title { font-weight: 700; color: var(--gold); margin-bottom: 8px; letter-spacing: 1px; border-bottom: 1px solid color-mix(in srgb,var(--gold) 30%,transparent); padding-bottom: 4px; }
+        .layer-panel label { display: flex; align-items: center; margin-bottom: 6px; cursor: pointer; color: var(--paper); }
+        .layer-panel label:hover { color: var(--gold); }
+        .layer-panel input { margin-right: 8px; accent-color: var(--gold); cursor: pointer; }
 
         .btn-group { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
         .action-btn {
-            width: 100%; padding: 6px 0; background: rgba(224, 123, 70, 0.2);
-            border: 1px solid rgba(224, 123, 70, 0.4); border-radius: 4px; color: #e07b46;
+            width: 100%; padding: 6px 0; background: color-mix(in srgb,var(--gold) 20%,transparent);
+            border: 1px solid color-mix(in srgb,var(--gold) 40%,transparent); border-radius: 4px; color: var(--gold);
             font-size: 0.75rem; font-weight: 700; cursor: pointer; transition: all 0.2s;
         }
-        .action-btn:hover { background: rgba(224, 123, 70, 0.35); color: #ede5d8; }
-        .action-btn.active { background: linear-gradient(135deg, #e07b46, #c96532); color: #151314; box-shadow: 0 0 10px rgba(224, 123, 70, 0.6); }
+        .action-btn:hover { background: color-mix(in srgb,var(--gold) 35%,transparent); color: var(--paper); }
+        .action-btn.active { background: linear-gradient(135deg, var(--gold), #c96532); color: var(--ink); box-shadow: 0 0 10px color-mix(in srgb,var(--gold) 60%,transparent); }
 
         /* 週期表圖例 (僅在週期表模式顯示) */
         .legend-box {
             position: absolute; bottom: 40px; left: 24px; z-index: 10;
-            background: rgba(21, 19, 20, 0.88); border: 1px solid rgba(224, 123, 70, 0.35);
+            background: color-mix(in srgb,var(--ink) 88%,transparent); border: 1px solid color-mix(in srgb,var(--gold) 35%,transparent);
             border-radius: 12px; padding: 12px 16px; backdrop-filter: blur(8px);
             font-size: 0.78rem; display: flex; gap: 16px; align-items: center;
             max-width: 90vw; overflow-x: auto; transition: opacity 0.3s ease;
             box-shadow: 0 4px 16px rgba(0,0,0,0.5);
         }
         .legend-box.hidden { display: none; }
-        .legend-item { display: flex; align-items: center; gap: 6px; color: #ede5d8; white-space: nowrap; }
+        .legend-item { display: flex; align-items: center; gap: 6px; color: var(--paper); white-space: nowrap; }
         .legend-line { width: 20px; height: 3px; border-radius: 2px; }
 
         /* 側邊抽屜 */
         .info-drawer {
             position: absolute; top: 0; right: -100%; width: 100%; max-width: 420px; height: 100%;
-            background: rgba(25, 21, 21, 0.96); border-left: 1px solid rgba(224, 123, 70, 0.4);
+            background: rgba(25, 21, 21, 0.96); border-left: 1px solid color-mix(in srgb,var(--gold) 40%,transparent);
             backdrop-filter: blur(12px); z-index: 20; padding: 30px 24px;
             display: flex; flex-direction: column; transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-            box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8); overflow-y: auto; color: #ede5d8;
+            box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8); overflow-y: auto; color: var(--paper);
         }
         .info-drawer.open { right: 0; }
-        .close-btn { position: absolute; top: 20px; right: 20px; background: none; border: none; color: #d6cbbe; font-size: 1.5rem; cursor: pointer; padding: 10px; z-index: 30; }
-        .close-btn:hover { color: #e07b46; }
+        .close-btn { position: absolute; top: 20px; right: 20px; background: none; border: none; color: var(--dim); font-size: 1.5rem; cursor: pointer; padding: 10px; z-index: 30; }
+        .close-btn:hover { color: var(--gold); }
 
         .drawer-avatar {
             width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
-            border: 2px solid #e07b46; box-shadow: 0 4px 16px rgba(0,0,0,0.6);
+            border: 2px solid var(--gold); box-shadow: 0 4px 16px rgba(0,0,0,0.6);
             margin-bottom: 12px;
         }
 
         .drawer-badge {
-            display: inline-block; background: rgba(224, 123, 70, 0.2); border: 1px solid rgba(224, 123, 70, 0.4);
-            color: #e07b46; font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 6px; margin-bottom: 8px; align-self: flex-start;
+            display: inline-block; background: color-mix(in srgb,var(--gold) 20%,transparent); border: 1px solid color-mix(in srgb,var(--gold) 40%,transparent);
+            color: var(--gold); font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 6px; margin-bottom: 8px; align-self: flex-start;
         }
-        .drawer-title { font-size: 1.5rem; font-weight: 800; color: #ede5d8; margin-bottom: 6px; }
+        .drawer-title { font-size: 1.5rem; font-weight: 800; color: var(--paper); margin-bottom: 6px; }
         .drawer-quote {
-            font-size: 0.88rem; font-style: italic; color: #f5a623; margin: 10px 0 16px; padding: 8px 12px;
-            background: rgba(21, 19, 20, 0.6); border-left: 3px solid #e07b46; border-radius: 0 6px 6px 0; line-height: 1.5;
+            font-size: 0.88rem; font-style: italic; color: var(--gold); margin: 10px 0 16px; padding: 8px 12px;
+            background: color-mix(in srgb,var(--ink) 60%,transparent); border-left: 3px solid var(--gold); border-radius: 0 6px 6px 0; line-height: 1.5;
         }
-        .drawer-content { font-size: 0.92rem; line-height: 1.7; color: #d6cbbe; white-space: pre-line; border-top: 1px solid rgba(224, 123, 70, 0.2); padding-top: 16px; margin-bottom: 24px; }
+        .drawer-content { font-size: 0.92rem; line-height: 1.7; color: var(--dim); white-space: pre-line; border-top: 1px solid color-mix(in srgb,var(--gold) 20%,transparent); padding-top: 16px; margin-bottom: 24px; }
         
         .drawer-btn-group { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
         .buy-book-btn {
-            display: block; width: 100%; padding: 12px; background: linear-gradient(135deg, #e07b46 0%, #c96532 100%);
-            border: none; border-radius: 10px; color: #151314; font-size: 0.95rem; font-weight: 800;
-            text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgba(224, 123, 70, 0.35); transition: all 0.25s ease;
+            display: block; width: 100%; padding: 12px; background: linear-gradient(135deg, var(--gold) 0%, #c96532 100%);
+            border: none; border-radius: 10px; color: var(--ink); font-size: 0.95rem; font-weight: 800;
+            text-align: center; text-decoration: none; box-shadow: 0 4px 12px color-mix(in srgb,var(--gold) 35%,transparent); transition: all 0.25s ease;
         }
-        .buy-book-btn:hover { background: linear-gradient(135deg, #f5a623 0%, #e07b46 100%); transform: translateY(-2px); color: #ede5d8; }
+        .buy-book-btn:hover { background: linear-gradient(135deg, var(--gold) 0%, var(--gold) 100%); transform: translateY(-2px); color: var(--paper); }
 
         .home-btn {
-            display: block; width: 100%; padding: 12px; background: rgba(21, 19, 20, 0.8);
-            border: 1px solid rgba(224, 123, 70, 0.4); border-radius: 10px; color: #d6cbbe; font-size: 0.95rem; font-weight: 700;
+            display: block; width: 100%; padding: 12px; background: color-mix(in srgb,var(--ink) 80%,transparent);
+            border: 1px solid color-mix(in srgb,var(--gold) 40%,transparent); border-radius: 10px; color: var(--dim); font-size: 0.95rem; font-weight: 700;
             text-align: center; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,0.4); transition: all 0.25s ease;
         }
-        .home-btn:hover { background: rgba(224, 123, 70, 0.2); color: #ede5d8; border-color: #e07b46; }
+        .home-btn:hover { background: color-mix(in srgb,var(--gold) 20%,transparent); color: var(--paper); border-color: var(--gold); }
 
         .hint-text { position: absolute; bottom: 18px; left: 24px; z-index: 10; font-size: 0.75rem; color: #a89f91; pointer-events: none; }
 
@@ -251,6 +264,7 @@
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 
@@ -321,11 +335,11 @@
         <a href="https://myship.7-11.com.tw/general/detail/GM2608074156966" target="_blank" class="buy-book-btn" onclick="gtag('event', 'Shop711_Click', {'source': 'periodic_drawer'});" style="flex: 1; font-size: 0.8rem; padding: 10px 6px; text-align: center; background: linear-gradient(135deg, #d97706 0%, #b45309 100%); border-color: #f59e0b;">尋找周邊</a>
     </div>
     <div style="display: flex; gap: 8px; width: 100%;">
-        <a href="https://rhoxdra.github.io/intro/vn_reader.html" target="_blank" rel="noopener noreferrer" class="buy-book-btn" onclick="gtag('event', 'Link_Click', {'link_name': 'vn_reader', 'link_category': 'site', 'source': 'periodic_drawer'});" style="flex: 1; font-size: 0.8rem; padding: 10px 6px; text-align: center; background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%); border-color: #38bdf8;">沉浸劇場</a>
+        <a href="vn_reader.html?view=chapters" target="_blank" rel="noopener noreferrer" class="buy-book-btn" onclick="gtag('event', 'Link_Click', {'link_name': 'vn_reader', 'link_category': 'site', 'source': 'periodic_drawer'});" style="flex: 1; font-size: 0.8rem; padding: 10px 6px; text-align: center; background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%); border-color: #38bdf8;">沉浸劇場</a>
         <a href="https://rhoxdra.github.io/endless-element-quiz/" target="_blank" rel="noopener noreferrer" class="buy-book-btn" onclick="gtag('event', 'Link_Click', {'link_name': 'partner_quiz', 'link_category': 'game', 'source': 'periodic_drawer'});" style="flex: 1; font-size: 0.8rem; padding: 10px 6px; text-align: center; background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 100%); border-color: #a78bfa;">契合測驗</a>
     </div>
     <!-- 返回首頁按鈕 -->
-    <a href="https://rhoxdra.github.io/intro/" class="home-btn">返回《無限元素》首頁</a>
+    <a href="index.html" class="home-btn">返回《無限元素》首頁</a>
 </div>
     </div>
 

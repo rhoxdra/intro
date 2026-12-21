@@ -18,7 +18,7 @@
 const openReaderScene=(()=>{
  const urls=[["破詛者宣言",[[0,"images/bg_area_city_night.webp"],[4,"images/bg_veil_broadcast.webp"],[17,"images/bg_secret_archive.webp"],[23,"images/bg_veil_broadcast.webp"],[42,"images/bg_fund_transfer.webp"],[46,"images/bg_veil_broadcast.webp"],[60,"images/bg_area_city_night.webp"]]],["無盡軌跡 薄明之戰 貳",[[0,"images/igarashi_fade.webp"],[3,"images/roar_battle.webp"],[23,"images/area_mourn.webp"],[30,"images/takawa_study.webp"],[34,"images/arc_run.webp"],[37,"images/kulu_sake.webp"],[44,"images/kulu_despair.webp"],[47,"images/arashiyama_elder.webp"],[51,"images/kouen_mural.webp"],[55,"images/proto_wait.webp"],[67,"images/bg_mine_cave.webp"],[72,"images/arc_waterfall.webp"],[78,"images/volt_river.webp"],[86,"images/tia_watch.webp"],[90,"images/kokumei_forest.webp"],[93,"images/koushou_shock.webp"],[97,"images/veil_furnace.webp"],[108,"images/kulu_fireworks.webp"],[112,"images/kouen_mural.webp"],[114,"images/area_fishing.webp"],[121,"images/bg_governor_office.webp"],[125,"images/koushou_water_ruins.webp"],[129,"images/kulu_fire_ruins.webp"],[135,"images/mini_igarashi.webp"],[139,"images/takawa_think.webp"],[146,"images/bg_governor_office.webp"],[149,"images/bg_source_island.webp"],[159,"images/volt_defeat.webp"],[165,"images/area_farewell.webp"],[169,"images/bg_source_island.webp"],[174,"images/kokumei_farewell.webp"],[185,"images/proto_defeat.webp"],[192,"images/bg_source_island.webp"],[201,"images/kulu_resolve.webp"],[223,"images/zoma_defeat.webp"],[230,"images/bg_source_island.webp"],[241,"images/jareth_final_form.webp"],[245,"images/lanlan_form.webp"],[257,"images/arc_ending.webp"]]],["無盡軌跡 薄明之戰 壹",[[0,"images/cover01.webp"],[3,"images/arc_escape.webp"],[16,"images/ultima_lab.webp"],[31,"images/bg_village_peace.webp"],[37,"images/bg_village_war.webp"],[39,"images/volt_attack.webp"],[48,"images/bg_village_war.webp"],[51,"images/roar_resolve.webp"],[58,"images/proto_climb.webp"],[66,"images/koushou_fall.webp"],[72,"images/kokumei_river.webp"],[81,"images/bg_forest_day.webp"],[88,"images/kulu_village_fire.webp"],[100,"images/igarashi_ball.webp"],[104,"images/volt_attack.webp"],[109,"images/bg_forest_day.webp"],[115,"images/igarashi_rain.webp"],[119,"images/kulu_berserk.webp"],[127,"images/takawa_lake.webp"],[131,"images/kulu_smoke.webp"],[136,"images/igarashi_captured.webp"],[139,"images/proto_throne.webp"],[147,"images/kokumei_cry.webp"],[167,"images/bg_forest_day.webp"],[171,"images/proto_throne.webp"],[177,"images/bg_forest_day.webp"],[184,"images/veil_question.webp"],[191,"images/igarashi_ship.webp"],[196,"images/bg_area_waste_day.webp"],[199,"images/arc_mountain.webp"],[201,"images/kulu_cry.webp"],[205,"images/arc_panic.webp"],[210,"images/bg_area_city_day.webp"],[212,"images/bg_governor_office.webp"],[215,"images/igarashi_resolve.webp"],[218,"images/area_deploy.webp"],[225,"images/bg_governor_office.webp"],[233,"images/area_playful.webp"],[238,"images/jareth_source.webp"],[240,"images/ultima_control.webp"],[245,"images/bg_area_city_night.webp"],[248,"images/bg_darknet.webp"],[250,"images/volt_confront.webp"],[252,"images/wos_beast.webp"],[256,"images/bg_governor_office.webp"],[261,"images/zoma_appear.webp"],[266,"images/igarashi_fade.webp"]]],["學園祭 渾解",[[0,"images/louka_bg.webp"],[3,"images/show_bg.webp"],[15,"images/bg_naka.webp"],[20,"images/gym_bg.webp"],[68,"images/bg_sunset.webp"],[97,"images/airship_bg.webp"],[132,"images/ikari.webp"],[162,"images/airship_bg.webp"]]],["學園祭 巡展",[[0,"images/bg_naka.webp"],[16,"images/green_bg.webp"],[36,"images/greensay_bg.webp"],[45,"images/green_bg.webp"],[56,"images/speech_bg.webp"],[79,"images/bg_naka.webp"],[84,"images/lunch_bg.webp"],[92,"images/bakery_bg.webp"],[124,"images/bg_naka.webp"],[127,"images/louka_bg.webp"]]],["學園祭 勝手",[[0,"images/bg2.webp"],[11,"images/bg_plain.webp"],[40,"images/chitar_bg.webp"],[50,"images/bg_naka.webp"],[65,"images/bg2.webp"],[72,"images/bg_water.webp"],[85,"images/bg2.webp"],[100,"images/bg_douwin.webp"],[124,"images/bg_run.webp"],[136,"images/bg_naka.webp"]]],["學園祭 啟幕",[[0,"images/bg_school.webp"],[42,"images/bg_run.webp"],[62,"images/bg2.webp"],[90,"images/bg_naka.webp"]]],["✦ 無盡軌跡",[[0,"images/HISTORY.webp"]]],["聚學舍",[[0,"images/GS.webp"]]],["賦形日",[[0,"images/BIRTH.webp"]]],["誓奪爪盟",[[0,"images/OC.webp"]]],["詛碼團",[[0,"images/ZOMATAN.webp"]]],["艾瑞爾軍",[[0,"images/AREAAR.webp"]]],["野性之聲",[[0,"images/VOICE.webp"]]],["對手",[[0,"images/RIVAL.webp"]]],["崩川牛子",[[0,"images/BON.webp"]]],["美食",[[0,"images/FOOD.webp"]]],["信仰",[[0,"images/OATH.webp"]]],["節日",[[0,"images/DAYS.webp"]]],["夥伴",[[0,"images/PART.webp"]]],["面貌",[[0,"images/FACE.webp"]]],["假如",[[0,"images/IF.webp"]]]], params=new URLSearchParams(location.search);
  let title=params.get('chapter')||'', step=0;
- if(!title && !params.has('music')){
+ if(!title && !params.has('music') && params.get('view')==='resume'){
   try{const p=JSON.parse(localStorage.getItem('ee_vn_read_v1'));if(p && p.step>0 && p.step<p.total-1){title=p.title;step=p.step}}catch(e){}
  }
  const norm=t=>String(t).replace(/[\s　✦《》]/g,'');
@@ -42,6 +42,19 @@ const openReaderScene=(()=>{
     <meta name="twitter:description" content="主題進展、無盡軌跡、回聲殘響與荒野焰嵐樂曲，視覺小說型閱讀體驗。">
     <meta name="twitter:image" content="https://rhoxdra.github.io/intro/images/og-banner.webp">
   <style>
+/* 《無限元素》共用配色。直接修改下面六個顏色可套用於首頁、選篇和閱讀介面。
+   首頁插畫只需替換 images/background.webp。 */
+:root{
+  --gold:#ff974d;       /* 主要按鈕、選取狀態與 NEW */
+  --pale:#ffc783;       /* 暖色高光 */
+  --ink:#100e0e;        /* 最深底色 */
+  --panel:#211b19;      /* 選單與面板 */
+  --paper:#fff3e4;      /* 主文字 */
+  --dim:#d9c9bd;        /* 次要文字 */
+  --line:color-mix(in srgb,var(--paper) 20%,transparent);
+}
+
+
     
     * {
       box-sizing: border-box;
@@ -69,7 +82,7 @@ const openReaderScene=(()=>{
       align-items: center;
       cursor: pointer;
       outline: none;
-      background-color: #151314;
+      background-color: var(--ink);
     }
 
     /* 背景圖層 (Cross-fade 平滑淡入淡出) */
@@ -102,9 +115,9 @@ const openReaderScene=(()=>{
     }
 
     .ctrl-btn {
-      background: rgba(30, 24, 23, 0.55);
-      color: #e07b46;
-      border: 1px solid rgba(224, 123, 70, 0.3);
+      background: color-mix(in srgb,var(--panel) 55%,transparent);
+      color: var(--gold);
+      border: 1px solid color-mix(in srgb,var(--gold) 30%,transparent);
       padding: 6px 14px;
       border-radius: 20px;
       font-size: 12px;
@@ -117,9 +130,9 @@ const openReaderScene=(()=>{
     }
 
     .ctrl-btn:hover, .ctrl-btn.active {
-      background: linear-gradient(135deg, #e07b46, #c96532);
-      color: #151314;
-      border-color: #f5a623;
+      background: linear-gradient(135deg, var(--gold), #c96532);
+      color: var(--ink);
+      border-color: var(--gold);
     }
 
     /* ====================================================
@@ -131,8 +144,8 @@ const openReaderScene=(()=>{
       width: 90%;
       max-width: 960px;
       min-height: 160px;
-      background: rgba(21, 19, 20, 0.78);
-      border: 1px solid rgba(224, 123, 70, 0.4);
+      background: color-mix(in srgb,var(--ink) 78%,transparent);
+      border: 1px solid color-mix(in srgb,var(--gold) 40%,transparent);
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
       border-radius: 14px;
       padding: 20px 28px;
@@ -154,8 +167,8 @@ const openReaderScene=(()=>{
       width: 140px;
       height: 140px;
       border-radius: 50%;
-      background-color: #151314;
-      border: 4px solid #e07b46;
+      background-color: var(--ink);
+      border: 4px solid var(--gold);
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.75), inset 0 0 10px rgba(0, 0, 0, 0.8);
       overflow: hidden;
       display: none;
@@ -186,7 +199,7 @@ const openReaderScene=(()=>{
     #speaker-name {
       font-size: 1.15rem;
       font-weight: bold;
-      color: #e07b46;
+      color: var(--gold);
       margin-bottom: 8px;
       letter-spacing: 1px;
       height: 1.4em;
@@ -195,7 +208,7 @@ const openReaderScene=(()=>{
     #content-text {
       font-size: 1.25rem;
       line-height: 1.8;
-      color: #ede5d8;
+      color: var(--paper);
       letter-spacing: 0.5px;
       text-align: left;
       white-space: pre-wrap;
@@ -222,7 +235,7 @@ const openReaderScene=(()=>{
       bottom: 10px;
       right: 18px;
       font-size: 13px;
-      color: #e07b46;
+      color: var(--gold);
       animation: bounce 1.2s infinite alternate;
     }
 
@@ -270,14 +283,14 @@ const openReaderScene=(()=>{
       position: absolute;
       top: 0; left: 0;
       width: 100%; height: 100%;
-      background: rgba(21, 19, 20, 0.85);
+      background: color-mix(in srgb,var(--ink) 85%,transparent);
       backdrop-filter: blur(4px);
       -webkit-backdrop-filter: blur(4px);
       z-index: 200;
       display: none;
       flex-direction: column;
       padding: 25px;
-      color: #ede5d8;
+      color: var(--paper);
     }
 
     /* ☰ 篇章選單彈窗 */
@@ -288,8 +301,8 @@ const openReaderScene=(()=>{
       width: 90%;
       max-width: 560px;
       max-height: 75vh;
-      background: rgba(30, 24, 23, 0.94);
-      border: 1px solid rgba(224, 123, 70, 0.4);
+      background: color-mix(in srgb,var(--panel) 94%,transparent);
+      border: 1px solid color-mix(in srgb,var(--gold) 40%,transparent);
       border-radius: 16px;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85);
       backdrop-filter: blur(6px);
@@ -298,7 +311,7 @@ const openReaderScene=(()=>{
       display: none;
       flex-direction: column;
       padding: 20px;
-      color: #ede5d8;
+      color: var(--paper);
     }
 
     /* 🌟 篇章彈窗頂部分類切換鈕 🌟 */
@@ -306,15 +319,15 @@ const openReaderScene=(()=>{
       display: flex;
       gap: 8px;
       margin-bottom: 12px;
-      border-bottom: 1px solid rgba(224, 123, 70, 0.25);
+      border-bottom: 1px solid color-mix(in srgb,var(--gold) 25%,transparent);
       padding-bottom: 8px;
     }
 
     .modal-tab-btn {
       flex: 1;
-      background: rgba(21, 19, 20, 0.7);
-      border: 1px solid rgba(224, 123, 70, 0.3);
-      color: #d6cbbe;
+      background: color-mix(in srgb,var(--ink) 70%,transparent);
+      border: 1px solid color-mix(in srgb,var(--gold) 30%,transparent);
+      color: var(--dim);
       padding: 6px 10px;
       border-radius: 8px;
       font-size: 0.82rem;
@@ -325,41 +338,41 @@ const openReaderScene=(()=>{
     }
 
     .modal-tab-btn:hover {
-      background: rgba(224, 123, 70, 0.25);
-      color: #ede5d8;
-      border-color: rgba(224, 123, 70, 0.6);
+      background: color-mix(in srgb,var(--gold) 25%,transparent);
+      color: var(--paper);
+      border-color: color-mix(in srgb,var(--gold) 60%,transparent);
     }
 
     .modal-tab-btn.active {
-      background: linear-gradient(135deg, #e07b46, #c96532);
-      color: #151314;
-      border-color: #f5a623;
-      box-shadow: 0 0 10px rgba(224, 123, 70, 0.4);
+      background: linear-gradient(135deg, var(--gold), #c96532);
+      color: var(--ink);
+      border-color: var(--gold);
+      box-shadow: 0 0 10px color-mix(in srgb,var(--gold) 40%,transparent);
     }
 
     .modal-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid rgba(224, 123, 70, 0.3);
+      border-bottom: 1px solid color-mix(in srgb,var(--gold) 30%,transparent);
       padding-bottom: 10px;
       margin-bottom: 12px;
     }
 
     .modal-title {
       font-size: 1.1rem;
-      color: #e07b46;
+      color: var(--gold);
       font-weight: bold;
     }
 
     .modal-close {
       background: none;
       border: none;
-      color: #d6cbbe;
+      color: var(--dim);
       font-size: 1.4rem;
       cursor: pointer;
     }
-    .modal-close:hover { color: #e07b46; }
+    .modal-close:hover { color: var(--gold); }
 
     .modal-body {
       flex-grow: 1;
@@ -372,22 +385,22 @@ const openReaderScene=(()=>{
     }
 
     .log-item {
-      background: rgba(30, 24, 23, 0.5);
+      background: color-mix(in srgb,var(--panel) 50%,transparent);
       padding: 10px 14px;
       border-radius: 8px;
-      border-left: 3px solid #e07b46;
+      border-left: 3px solid var(--gold);
     }
 
     .log-text {
       font-size: 0.95rem;
-      color: #ede5d8;
+      color: var(--paper);
       line-height: 1.6;
       white-space: pre-wrap;
     }
 
     .chapter-card {
-      background: rgba(30, 24, 23, 0.6);
-      border: 1px solid rgba(224, 123, 70, 0.25);
+      background: color-mix(in srgb,var(--panel) 60%,transparent);
+      border: 1px solid color-mix(in srgb,var(--gold) 25%,transparent);
       padding: 12px 16px;
       border-radius: 10px;
       cursor: pointer;
@@ -400,9 +413,9 @@ const openReaderScene=(()=>{
     }
 
     .chapter-card:hover, .chapter-card.active {
-      background: rgba(224, 123, 70, 0.25);
-      border-color: #e07b46;
-      box-shadow: 0 0 10px rgba(224, 123, 70, 0.35);
+      background: color-mix(in srgb,var(--gold) 25%,transparent);
+      border-color: var(--gold);
+      box-shadow: 0 0 10px color-mix(in srgb,var(--gold) 35%,transparent);
       /* 移除 transform: translateX(4px) 避免觸發水平溢出抖動 */
     }
 
@@ -413,8 +426,8 @@ const openReaderScene=(()=>{
       width: 90%;
       max-width: 960px;
       max-height: 75vh;
-      background: rgba(21, 19, 20, 0.88);
-      border: 1px solid rgba(224, 123, 70, 0.5);
+      background: color-mix(in srgb,var(--ink) 88%,transparent);
+      border: 1px solid color-mix(in srgb,var(--gold) 50%,transparent);
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.85);
       border-radius: 14px;
       padding: 18px 22px;
@@ -431,7 +444,7 @@ const openReaderScene=(()=>{
       justify-content: space-between;
       align-items: center;
       margin-bottom: 12px;
-      border-bottom: 1px solid rgba(224, 123, 70, 0.3);
+      border-bottom: 1px solid color-mix(in srgb,var(--gold) 30%,transparent);
       padding-bottom: 8px;
     }
 
@@ -464,12 +477,12 @@ const openReaderScene=(()=>{
     .music-stage-lyrics {
       flex: 1;
       background: rgba(15, 13, 14, 0.7);
-      border-left: 3px solid #e07b46;
+      border-left: 3px solid var(--gold);
       border-radius: 0 8px 8px 0;
       padding: 12px 14px;
       font-size: 0.88rem;
       line-height: 1.7;
-      color: #ede5d8;
+      color: var(--paper);
       white-space: pre-wrap;
       max-height: 240px;
       overflow-y: auto;
@@ -497,16 +510,16 @@ const openReaderScene=(()=>{
     .chapter-card-title {
       font-size: 0.98rem;
       font-weight: bold;
-      color: #ede5d8;
+      color: var(--paper);
     }
 
     .chapter-card-badge {
       font-size: 0.7rem;
-      background: rgba(224, 123, 70, 0.2);
-      color: #e07b46;
+      background: color-mix(in srgb,var(--gold) 20%,transparent);
+      color: var(--gold);
       padding: 2px 8px;
       border-radius: 4px;
-      border: 1px solid rgba(224, 123, 70, 0.4);
+      border: 1px solid color-mix(in srgb,var(--gold) 40%,transparent);
     }
 
     /* 左右半邊點擊導覽（手機版專用） */
@@ -602,13 +615,13 @@ const openReaderScene=(()=>{
     }
   
     .flame-subtab-group{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
-    .flame-subtab-btn{padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#d6cbbe;cursor:pointer;font-size:.85rem}
-    .flame-subtab-btn.active{background:#e07b46;color:#fff;border-color:#e07b46}
+    .flame-subtab-btn{padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:var(--dim);cursor:pointer;font-size:.85rem}
+    .flame-subtab-btn.active{background:var(--gold);color:#fff;border-color:var(--gold)}
     .shorts-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
     .shorts-card{border:1px solid rgba(255,255,255,.18);border-radius:12px;overflow:hidden;cursor:pointer;background:rgba(255,255,255,.04)}
     .shorts-thumb{aspect-ratio:9/16;position:relative;background:#222}
     .shorts-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-    .shorts-badge{position:absolute;top:6px;left:6px;font-size:.7rem;padding:2px 8px;border-radius:999px;background:#e07b46;color:#fff}
+    .shorts-badge{position:absolute;top:6px;left:6px;font-size:.7rem;padding:2px 8px;border-radius:999px;background:var(--gold);color:#fff}
     .shorts-title{padding:8px;font-size:.85rem;font-weight:600;color:#f2e9dc}
 
 
@@ -620,7 +633,7 @@ const openReaderScene=(()=>{
 #stage{background:#20243c linear-gradient(160deg,#293857,#40322e 70%,#211d23) center top / cover no-repeat}
 .bg-layer{transition:opacity .18s ease-out}
 #controls-bar{top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));align-items:center}
-#controls-bar .ctrl-btn{display:inline-flex;justify-content:center;align-items:center;padding:0 12px;min-height:40px;min-width:44px;background-color:#191512e8;color:#ffbe86;font-size:13px}
+#controls-bar .ctrl-btn{display:inline-flex;justify-content:center;align-items:center;padding:0 12px;min-height:40px;min-width:44px;background-color:color-mix(in srgb,var(--panel) 91%,transparent);color:var(--gold);font-size:13px}
 #controls-bar .ctrl-btn.active,#controls-bar .ctrl-btn:hover{color:#21150f}
 #controls-bar [hidden]{display:none!important}
 #avatar-wrapper{bottom:100%;margin-bottom:4px!important}
@@ -684,8 +697,8 @@ const openReaderScene=(()=>{
 .entering{display:none}
 .preparing #stage{pointer-events:none}
 .preparing #stage>*:not(.entering){visibility:hidden}
-.preparing .entering{display:block;position:relative;z-index:3;background:#1b181be6;padding:12px 20px;font-size:15px;letter-spacing:.06em;border-radius:6px;color:#ffdab1}
-#controls-bar .ctrl-btn:not(.active):hover{background:#f5ac73;color:#231709}
+.preparing .entering{display:block;position:relative;z-index:3;background:color-mix(in srgb,var(--panel) 90%,transparent);padding:12px 20px;font-size:15px;letter-spacing:.06em;border-radius:6px;color:var(--pale)}
+#controls-bar .ctrl-btn:not(.active):hover{background:var(--gold);color:#231709}
 #chapter-list>*{flex-shrink:0}
 #chapter-list .chapter-card-title{min-width:0;overflow-wrap:anywhere}
 .chapter-card-badge{flex-shrink:0;margin-left:5px}
@@ -703,11 +716,110 @@ const openReaderScene=(()=>{
  #music-stage-panel:not(.shorts-mode) .music-stage-video{flex:none!important;width:100%}
  #music-stage-panel:not(.shorts-mode) .music-stage-lyrics{flex:none}
 }
+/* 沉浸劇場選篇，原有閱讀舞台仍使用自己的場景與角色配置。 */
+#chapter-modal{position:fixed;inset:0;transform:none;max-width:none;max-height:none;width:100%;height:100%;margin:0;border-radius:0;border:0;background:linear-gradient(90deg,#11100fd4,color-mix(in srgb,var(--ink) 86%,transparent) 46%,color-mix(in srgb,var(--ink) 94%,transparent)),url('images/bg_area_city_night.webp') center / cover no-repeat;padding:0;color:var(--paper);align-items:center;justify-content:center;box-shadow:none;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+body.browsing #stage{visibility:hidden}
+.catalog-inner{width:min(100%,51rem);max-height:100%;padding:max(3.5vh,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(2.5vh,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));display:flex;flex-direction:column;min-height:0;height:min(100dvh,960px);min-width:0;box-sizing:border-box}
+#chapter-modal .modal-header{border:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0;margin:0 0 .65rem}
+#catalog-title{color:var(--paper);font-size:clamp(1.4rem,2.4vw,2.1rem);letter-spacing:.1em;outline:none;font-weight:850}
+#chapter-modal .modal-close,.ending-close{color:var(--paper);border:0;background:none;cursor:pointer;font-size:1.3rem;width:44px;height:44px;flex:none}
+#chapter-modal .modal-close:hover,.ending-close:hover{color:var(--gold)}
+#chapter-modal .modal-tab-group{display:flex;flex-wrap:wrap;gap:0 2rem;flex:none;border-bottom:1px solid var(--line);padding:0;margin:0}
+#chapter-modal .modal-tab-btn{color:var(--dim);font-size:1rem;letter-spacing:.1em;border:0;border-radius:0;background:none;box-shadow:none;flex:0 0 auto;padding:.44rem 0 .7rem;min-height:44px;position:relative}
+#chapter-modal .modal-tab-btn.active,#chapter-modal .modal-tab-btn:hover{color:var(--gold)}
+#chapter-modal .modal-tab-btn.active{box-shadow:0 2px var(--gold)}
+#chapter-list{min-height:0;flex:1;gap:0;padding:0 .75rem 1rem 0;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--gold) 44%,transparent) #2b231e40;overscroll-behavior:contain}
+#chapter-list::-webkit-scrollbar{display:block;width:4px}
+#chapter-list::-webkit-scrollbar-thumb{background:#d591594d}
+#chapter-list h3{font-size:.94rem;line-height:1.5;letter-spacing:.08em;font-weight:600;padding:1.25rem 0 .25rem;color:var(--gold)}
+#category-copy{font-size:.96rem;line-height:1.65;color:var(--dim);margin:1rem 0 .3rem}
+#chapter-list .chapter-card{display:flex;align-items:center;border:0;border-bottom:1px solid var(--line);gap:1.2rem;background:none;padding:14px 0;text-align:left;font-family:inherit;box-shadow:none;border-radius:0;color:var(--paper);text-decoration:none}
+#chapter-list .chapter-card:hover,#chapter-list .chapter-card:focus-visible{background:linear-gradient(90deg,transparent,#ffa55c1c,transparent)}
+#chapter-list .chapter-card:hover .chapter-card-title,#chapter-list .chapter-card.active .chapter-card-title{color:var(--gold)}
+#chapter-list .story-row{justify-content:flex-start}
+#chapter-list .story-row img{width:clamp(120px,10vw,168px);height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;flex:none;background-size:cover;background-position:center;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%)}
+#chapter-list .chapter-card-title{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .85rem;font-size:1.145rem;font-weight:750;color:var(--paper);letter-spacing:.05em;line-height:1.5}
+#chapter-list .catalog-copy{min-width:0;display:grid;gap:.3rem}
+.new-tag{background:var(--gold);color:var(--ink);font:bold .78rem/1.1 Arial,sans-serif;letter-spacing:.065em;padding:3px 7px;clip-path:polygon(0 0,100% 0,100% 77%,90% 100%,0 100%)}
+#chapter-list .summary{color:var(--dim);font-size:.96rem;line-height:1.62;overflow-wrap:anywhere}
+#chapter-list .chapter-card-badge{background:none;border:0;font-size:.88rem;color:var(--gold)}
+#chapter-list .restart-group{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line)}
+#chapter-list .restart-group .chapter-card{border-bottom:none;min-width:0}
+.restart-group>button:last-child,.ending-actions button{color:var(--gold);font:inherit;cursor:pointer;border:0;background:none;min-height:44px}
+.restart-group>button:last-child{font-size:.9rem;flex:none}
+#chapter-list .resume-row .chapter-card-title{color:var(--gold)}
+#chapter-list .flame-subtab-group{padding:10px 0;flex-wrap:wrap;position:static;background:none;margin:0}
+#chapter-list .flame-subtab-btn{font-size:.9rem;color:var(--paper);padding:7px 9px;min-height:38px;border-radius:4px}
+#chapter-list .flame-subtab-btn.active{background:var(--gold);color:var(--ink)}
+#chapter-list .shorts-title{font-size:.94rem}
+#chapter-list .shorts-grid{padding-top:.75rem}
+#chapter-modal :is(button,[role=button]):focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+#chapter-complete-exit{position:fixed;left:50%;top:50%;width:min(92vw,29rem);max-height:92dvh;overflow:auto;background:color-mix(in srgb,var(--panel) 97%,transparent);color:var(--paper);border:1px solid color-mix(in srgb,var(--gold) 47%,transparent);border-radius:8px;padding:1.6rem 1.1rem 1.1rem;text-align:center;box-shadow:0 16px 70px #09070588;z-index:90;outline:none}
+#ending-name{font-size:1.1rem;line-height:1.6;padding:0 1.6rem;overflow-wrap:anywhere}
+.ending-close{position:absolute;right:3px;top:3px}
+.ending-actions,.ending-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.3rem 1.3rem}
+.ending-actions{padding:1rem 0}
+.ending-actions #next-story{background:var(--gold);color:var(--ink);font-weight:800;padding:9px 15px}
+.ending-links{border-top:1px solid var(--line);padding-top:.5rem}
+.ending-links a{font-size:.93rem;color:var(--dim);text-decoration:none;padding:.78rem 0}
+.ending-links a:hover,.ending-actions button:hover{color:var(--gold);text-decoration:underline;text-underline-offset:.3rem}
+#controls-bar .ctrl-btn{font-size:.9rem;color:var(--pale);background:var(--panel)}
+#controls-bar .ctrl-btn.active,#controls-bar .ctrl-btn:hover{background:var(--gold);color:var(--ink)}
+[hidden]{display:none!important}
+@media(max-width:65rem){
+ .catalog-inner{padding-top:calc(62px + env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+ #chapter-modal .modal-header{position:absolute;top:calc(10px + env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));height:42px;gap:4px}
+ #catalog-title{font-size:1.15rem}
+}
+@media(max-width:40rem){
+ .catalog-inner{padding-inline:max(16px,env(safe-area-inset-left)) max(13px,env(safe-area-inset-right))}
+ #chapter-modal .modal-tab-group{justify-content:space-between;gap:0 .6rem}
+ #chapter-modal .modal-tab-btn{font-size:.95rem;letter-spacing:.04em}
+ #chapter-list{padding-right:4px}
+ #chapter-list .chapter-card{gap:.85rem;padding:13px 0}
+ #chapter-list .chapter-card-title{font-size:1rem;gap:4px 7px}
+ #chapter-list .story-row img{width:26%;min-width:60px}
+ #chapter-list .summary,#category-copy{font-size:.9rem;line-height:1.55}
+ #chapter-list h3{font-size:.92rem;padding-top:1rem}
+ #chapter-list .restart-group{flex-direction:column;align-items:stretch;gap:0}
+ #chapter-list .restart-group>button:last-child{text-align:right}
+}
+@media(max-width:350px){#controls-bar .ctrl-btn{min-width:40px;padding-inline:5px;font-size:13px}}
+@media(max-width:660px){#controls-bar .ctrl-btn{font-size:14px;padding-inline:6px}}
+@media(max-height:500px){
+ .catalog-inner{padding-top:calc(10px + env(safe-area-inset-top));padding-inline:max(112px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-right));height:100dvh}
+ #chapter-modal .modal-header{margin:0;top:calc(9px + env(safe-area-inset-top))}
+ #chapter-modal .modal-tab-group{gap:0 .9rem;padding-right:9.5rem}
+ #chapter-modal .modal-tab-btn{font-size:.88rem;padding:.25rem 0;letter-spacing:0}
+ #chapter-list .story-row img{width:90px}
+ #chapter-list .chapter-card{padding:9px 0}
+ #chapter-list h3{padding-top:.7rem}
+}
+@media(max-height:500px) and (max-width:660px){
+ .catalog-inner{padding-top:calc(55px + env(safe-area-inset-top));padding-inline:max(18px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-right))}
+ #chapter-modal .modal-tab-group{padding:0;justify-content:flex-start}
+ #category-copy{display:none}
+}
+@media(max-width:23rem){
+ #catalog-title{font-size:1rem}.catalog-inner{padding-top:calc(58px + env(safe-area-inset-top))}#chapter-modal .modal-tab-group{gap:0 .36rem}
+ #chapter-modal .modal-tab-btn{font-size:.9rem}
+}
+@media(max-width:19rem){#catalog-title{font-size:16px}#chapter-modal .modal-tab-btn{font-size:14px}}
+
+
+@media(min-width:40.01rem){
+ .modal-tab-btn .tab-detail{font-size:.89rem;letter-spacing:.04em;margin-left:.46rem;color:var(--dim);font-weight:400}
+}
+@media(max-width:40rem),(max-height:520px){.tab-detail{display:none}}
+@media(max-height:520px) and (min-width:661px){
+ #chapter-modal .modal-tab-group{padding-right:8rem}
+}
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body class="preparing">
 
-  <div id="stage" onclick="stageTap(event)">
+  <div id="stage" tabindex="-1" onclick="stageTap(event)">
     <span class="entering" role="status">沉浸劇場　準備場景中…</span>
     <!-- 左右分區點擊區域（手機版專用） -->
     <div class="click-zone-left" onclick="event.stopPropagation(); stepLeft();" title="上一句"></div>
@@ -723,8 +835,6 @@ const openReaderScene=(()=>{
       <button id="auto-btn" class="ctrl-btn" onclick="toggleAuto()">自動</button>
       <button class="ctrl-btn" onclick="openLogModal()">回顧</button>
       <button id="audio-btn" class="ctrl-btn" onclick="toggleSound()">配樂</button>
-      <a class="ctrl-btn" style="text-decoration: none;" target="_blank" rel="noopener noreferrer" href="https://www.bookwalker.com.tw/search?v=1147&series_display=1" onclick="gtag('event', 'Book_Walker_Click', {'source': 'vn_reader', 'item_name': chaptersData[currentChapterIndex] ? chaptersData[currentChapterIndex].title : '', 'item_type': 'chapter'});">買書</a>
-      <a class="ctrl-btn" style="text-decoration: none;" target="_blank" rel="noopener noreferrer" href="https://rhoxdra.github.io/endless-element-quiz/" onclick="gtag('event', 'Link_Click', {'link_name': 'partner_quiz', 'link_category': 'game', 'source': 'vn_reader'});">測驗</a>
       <button class="ctrl-btn" onclick="toggleVnUI(event)" title="隱藏對話框觀看純背景">隱藏</button>
     </div>
 
@@ -764,17 +874,18 @@ const openReaderScene=(()=>{
     </div>
   </div>
 
-  <!-- 讀完一篇後的下一步 -->
-  <div id="chapter-complete-exit" style="display: none; position: fixed; left: 50%; transform: translateX(-50%); z-index: 60; background: rgba(21,19,20,0.92); border: 1px solid rgba(224,123,70,0.6); border-radius: 14px; padding: 14px 16px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.6); max-width: 92vw;">
-    <div style="color: #ede5d8; font-weight: 800; margin-bottom: 10px;">這一篇讀完了，接下來想去哪？</div>
-    <div style="display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;">
-      <button class="ctrl-btn" onclick="hideChapterCompleteExit(); openChapterModal();">目錄</button>
-      <a class="ctrl-btn" style="text-decoration: none;" target="_blank" rel="noopener noreferrer" href="https://www.bookwalker.com.tw/search?v=1147&series_display=1" onclick="gtag('event', 'Book_Walker_Click', {'source': 'vn_complete', 'item_name': chaptersData[currentChapterIndex] ? chaptersData[currentChapterIndex].title : '', 'item_type': 'chapter'});">買書</a>
-      <a class="ctrl-btn" style="text-decoration: none;" target="_blank" rel="noopener noreferrer" href="https://myship.7-11.com.tw/general/detail/GM2608074156966" onclick="gtag('event', 'Shop711_Click', {'source': 'vn_complete'});">周邊</a>
-      <button class="ctrl-btn" onclick="hideChapterCompleteExit();">✕</button>
-    </div>
+  <!-- 最後一段讀完、讀者再前進時才顯示。 -->
+  <div id="chapter-complete-exit" tabindex="-1" role="dialog" aria-labelledby="ending-name" style="display:none">
+     <button class="ending-close" aria-label="留在這一幕" onclick="hideChapterCompleteExit()">✕</button>
+     <h2 id="ending-name"></h2>
+     <div class="ending-actions">
+       <button id="next-story" hidden></button><button onclick="openChapterModal()">回到篇章</button>
+     </div>
+     <div class="ending-links">
+       <a href="https://www.bookwalker.com.tw/search?v=1147&series_display=1" target="_blank" rel="noopener" onclick="endingLink('Book_Walker_Click')">試閱與收藏原著</a>
+       <a href="https://myship.7-11.com.tw/general/detail/GM2608074156966" target="_blank" rel="noopener" onclick="endingLink('Shop711_Click')">看看角色周邊</a>
+     </div>
   </div>
-
   <!-- 歷史履歷 Log 彈窗 -->
   <div id="log-modal" onclick="event.stopPropagation()">
     <div class="modal-header">
@@ -784,27 +895,28 @@ const openReaderScene=(()=>{
     <div id="log-body" class="modal-body"></div>
   </div>
 
-  <!-- ☰ 篇章選擇彈窗 -->
-  <div id="chapter-modal" onclick="event.stopPropagation()">
-    <div class="modal-header">
-      <div class="modal-title">☰ 目錄選擇</div>
-      <button class="modal-close" onclick="closeChapterModal()">✕</button>
-    </div>
-    <!-- 篇章四大分類按鈕 -->
-    <div class="modal-tab-group">
-      <button id="tab-btn-theme" class="modal-tab-btn active" onclick="switchChapterTab('theme')">主題進展</button>
-      <button id="tab-btn-flame" class="modal-tab-btn" onclick="switchChapterTab('flame')">荒野焰嵐</button>
-      <button id="tab-btn-orbit" class="modal-tab-btn" onclick="switchChapterTab('orbit')">無盡軌跡</button>
-      <button id="tab-btn-echo" class="modal-tab-btn" onclick="switchChapterTab('echo')">回聲殘響</button>
-    </div>
-    <div id="chapter-list" class="modal-body"></div>
-    <div class="menu-links"><a class="ctrl-btn" style="text-decoration: none;" target="_blank" rel="noopener noreferrer" href="https://www.bookwalker.com.tw/search?v=1147&series_display=1" onclick="gtag('event', 'Book_Walker_Click', {'source': 'vn_reader', 'item_name': chaptersData[currentChapterIndex] ? chaptersData[currentChapterIndex].title : '', 'item_type': 'chapter'});">買書</a><a class="ctrl-btn" style="text-decoration: none;" target="_blank" rel="noopener noreferrer" href="https://rhoxdra.github.io/endless-element-quiz/" onclick="gtag('event', 'Link_Click', {'link_name': 'partner_quiz', 'link_category': 'game', 'source': 'vn_reader'});">測驗</a></div>
+  <div id="chapter-modal" role="dialog" aria-modal="true" aria-labelledby="catalog-title">
+     <div class="catalog-inner">
+       <div class="modal-header">
+         <h1 id="catalog-title" tabindex="-1">沉浸劇場</h1>
+         <button class="modal-close" onclick="exitCatalog()" aria-label="返回閱讀">✕</button>
+       </div>
+       <nav class="modal-tab-group" aria-label="劇場分類">
+        <button class="modal-tab-btn" id="tab-btn-theme" onclick="switchChapterTab('theme')">故事篇章</button>
+        <button class="modal-tab-btn" id="tab-btn-echo" onclick="switchChapterTab('echo')">回聲殘響<span class="tab-detail">設定與軼事</span></button>
+        <button class="modal-tab-btn" id="tab-btn-flame" onclick="switchChapterTab('flame')">荒野焰嵐<span class="tab-detail">音樂與演出</span></button>
+       </nav>
+       <p id="category-copy" hidden></p>
+       <div id="chapter-list" class="modal-body"></div>
+     </div>
   </div>
 
   <script>
+    // 篇章上架時可以設 isNew: true。order 排序，follow 指定下一篇，synopsis 為選篇短介。
     const announcements = [
   {
       title: "破詛者宣言",
+      isNew: true, thumb: "images/news10.webp", synopsis: "全城的螢幕同時暗了下來。下一秒，白珥向眾人行了個紳士禮。",
       badge: "主題進展",
       bgImage: "images/bg_area_city_night.webp",
       story: [
@@ -873,6 +985,7 @@ const openReaderScene=(()=>{
     },    
  {
       title: "無盡軌跡 薄明之戰 貳",
+      order: 2, synopsis: "告別恩師後，他們得自己決定，往後的路該怎麼走。",
       badge: "無盡軌跡",
       bgImage: "images/igarashi_fade.webp",
       story: [
@@ -1147,6 +1260,7 @@ const openReaderScene=(()=>{
     },
 {
       title: "無盡軌跡 薄明之戰 壹",
+      order: 1, follow: "無盡軌跡 薄明之戰 貳", synopsis: "暴雨中，洛爾和克爾在泥濘裡發現了一名受傷的犬族青年。",
       badge: "無盡軌跡",
       bgImage: "images/cover01.webp",
       story: [
@@ -1430,6 +1544,7 @@ const openReaderScene=(()=>{
 
     {
         title: "學園祭 渾解",
+      series: "學園祭", order: 4, synopsis: "克明輕轉法杖，視聽教室裡懸掛的玻璃片接連亮了起來。",
         badge: "主題進展",
         bgImage: "images/louka_bg.webp",
         story: [
@@ -1616,6 +1731,7 @@ const openReaderScene=(()=>{
       },
       {
   title: "學園祭 巡展",
+      series: "學園祭", order: 3, follow: "學園祭 渾解", synopsis: "崩對科展興趣缺缺，倒是很想知道，身旁的人為什麼跟著他。",
   badge: "主題進展",
   bgImage: "images/bg_naka.webp",
   story: [
@@ -1794,6 +1910,7 @@ const openReaderScene=(()=>{
 },
       {
         title: "學園祭 勝手",
+      series: "學園祭", order: 2, follow: "學園祭 巡展", synopsis: "才剛躍下峭壁，亞爾克就發現自己還是追不上銳步教授。",
         badge: "主題進展",
         bgImage: "images/bg2.webp",
         story: [
@@ -1946,6 +2063,7 @@ const openReaderScene=(()=>{
       },
       {
         title: "學園祭 啟幕",
+      series: "學園祭", order: 1, follow: "學園祭 勝手", synopsis: "無人機灑下漫天花瓣，聚學舍迎來一群格外引人注目的客人。",
         badge: "主題進展",
         bgImage: "images/background.webp",
         story: [
@@ -2213,6 +2331,7 @@ const openReaderScene=(()=>{
 
       return {
         title: item.title,
+        isNew: item.isNew, order: item.order, series: item.series, follow: item.follow, synopsis: item.synopsis, thumb: item.thumb,
         badge: item.badge,
         bgImage: item.bgImage,
         story: storySteps
@@ -2813,30 +2932,7 @@ Yeah 偽りの舞台 幕が上がるぜ
     if (foundIdx !== -1) {
       initialChapterIndex = foundIdx;
     }
-    // 🌟 深連結：?chapter=篇章名（空白可省略）或 ?chapter=索引；?music=flame3 直接播該曲
-    let vnStartSource = 'default';
-    let vnDeepLinkMusic = null;
-    try {
-      const vnParams = new URLSearchParams(location.search);
-      const normTitle = t => String(t || '').replace(/[\s　✦《》]/g, '');
-      const chapterParam = vnParams.get('chapter');
-      if (chapterParam) {
-        let idx = chaptersData.findIndex(c => normTitle(c.title) === normTitle(chapterParam));
-        if (idx === -1 && /^\d+$/.test(chapterParam)) idx = parseInt(chapterParam, 10);
-        if (idx >= 0 && idx < chaptersData.length) {
-          initialChapterIndex = idx;
-          vnStartSource = 'deeplink';
-          const badgeTab = { '主題進展': 'theme', '無盡軌跡': 'orbit', '回聲殘響': 'echo' };
-          if (badgeTab[chaptersData[idx].badge]) currentModalTab = badgeTab[chaptersData[idx].badge];
-        }
-      }
-      const musicParam = vnParams.get('music');
-      if (musicParam) {
-        vnDeepLinkMusic = flameMusicList.find(m => m.id === musicParam || normTitle(m.title) === normTitle(musicParam)) || null;
-        if (vnDeepLinkMusic) vnStartSource = 'deeplink';
-      }
-    } catch (e) {}
-
+    let vnDeepLinkMusic=null;
     // 核心狀態變數宣告
     let currentChapterIndex = initialChapterIndex;
     let activeMusicItem = null;
@@ -2853,14 +2949,174 @@ Yeah 偽りの舞台 幕が上がるぜ
 const trackedMilestones = new Set();
 let vnFirstLoad = true;
 
-function showChapterCompleteExit() {
-  const el = document.getElementById('chapter-complete-exit');
-  if (el) el.style.display = 'block';
+// 只開篇章時，不啟動對話、配樂、閱讀進度或篇章瀏覽紀錄。
+let entranceOnly=false,hasScene=false;
+const catalog=document.getElementById('chapter-modal');
+const theatreStage=document.getElementById('stage');
+const tidy=t=>String(t||'').replace(/[\s　✦《》]/g,'');
+function tabFor(chapter){return chapter?.badge==='回聲殘響'?'echo':'theme'}
+function goChapter(index,step=0,source='menu'){
+ if(!chaptersData[index]?.story[step])return enterCatalog();
+ stopAuto();closeLogModal();closeChapterModal();closeMusicStagePanel();
+ entranceOnly=false;hasScene=true;vnDeepLinkMusic=null;
+ document.body.classList.remove('vn-ui-hidden','browsing');
+ currentChapterIndex=index;currentStepIndex=step;
+ pausedLoading=false;readerClosed=false;
+ preloadChapterBackgrounds(index,step);
+ trackChapterStart(source);renderStep();
+ theatreStage.focus({preventScroll:true});
 }
-function hideChapterCompleteExit() {
-  const el = document.getElementById('chapter-complete-exit');
-  if (el) el.style.display = 'none';
+function goSong(song){
+ if(!song)return enterCatalog('flame');
+ stopAuto();closeLogModal();closeChapterModal();
+ document.body.classList.remove('vn-ui-hidden','browsing');
+ entranceOnly=false;readerClosed=false;vnDeepLinkMusic=null;
+ launchFlameMusicMode(song);theatreStage.focus({preventScroll:true});
 }
+function enterCatalog(tab='theme'){
+ stopAuto();clearInterval(typingTimer);isTyping=false;
+ closeLogModal();closeMusicStagePanel();stopChapterBgm();hideChapterCompleteExit();
+ entranceOnly=true;hasScene=false;pausedLoading=true;
+ document.body.classList.remove('vn-ui-hidden');
+ currentModalTab=tab;
+ if(tab==='flame')currentFlameSubTab='mv';
+ openChapterModal();
+}
+function enterReader(route,source='external'){
+ readerClosed=false;
+ if(route==='@chapters')enterCatalog();
+ else if(route==='@music')enterCatalog('flame');
+ else if(route==='@resume'){
+   const p=readPosition();
+   if(p)goChapter(p.idx,p.step,'resume');else enterCatalog();
+ }else if(route.startsWith('music:')){
+   const music=route.slice(6);
+   goSong(flameMusicList.find(m=>m.id===music||tidy(m.title)===tidy(music)));
+ }else if(route==='latest'||route==='最新篇'||route==='最新'||!route){
+   if(defaultMusicItem)goSong(defaultMusicItem);
+   else goChapter(foundIdx>=0?foundIdx:0,0,source);
+ }else{
+   const idx=/^\d+$/.test(route)?Number(route):chaptersData.findIndex(c=>tidy(c.title)===tidy(route));
+   if(idx>=0&&idx<chaptersData.length)goChapter(idx,0,source);
+   else enterCatalog();
+ }
+}
+function exitCatalog(){
+ if(entranceOnly){
+   if(window.parent!==window)parent.postMessage({type:'CLOSE_READER'},'*');
+   else location.href='index.html';
+ }else closeChapterModal();
+}
+function openChapterModal(){
+ if(isAuto)stopAuto();
+ hideChapterCompleteExit();
+ if(!entranceOnly)currentModalTab=activeMusicItem?'flame':tabFor(chaptersData[currentChapterIndex]);
+ const closer=catalog.querySelector('.modal-close');
+ closer.hidden=entranceOnly&&window.parent!==window;
+ closer.setAttribute('aria-label',entranceOnly?'返回首頁':'返回閱讀');
+ document.body.classList.add('browsing');theatreStage.inert=true;
+ catalog.style.display='flex';switchChapterTab(currentModalTab);
+ document.getElementById('catalog-title').focus({preventScroll:true});
+}
+function closeChapterModal(){
+ const visible=catalog.style.display==='flex';
+ catalog.style.display='none';theatreStage.inert=false;document.body.classList.remove('browsing');
+ if(visible)theatreStage.focus({preventScroll:true});
+}
+function switchChapterTab(tabName){
+ currentModalTab=tabName==='orbit'?'theme':tabName;
+ catalog.querySelectorAll('.modal-tab-btn').forEach(btn=>{
+    const on=btn.id==='tab-btn-'+currentModalTab;
+    btn.classList.toggle('active',on);btn.setAttribute('aria-pressed',String(on));
+ });
+ const hint=document.getElementById('category-copy');
+ hint.textContent=({theme:'',echo:'元素一族的往事、夥伴的日常，還有故事之外的設定。',flame:'荒野焰嵐的演出、歌詞與故事配樂。'})[currentModalTab]||'';
+ hint.hidden=!hint.textContent;
+ renderChapterModalContent();
+}
+function catalogHeading(text){
+ const heading=document.createElement('h3');heading.textContent=text;
+ document.getElementById('chapter-list').append(heading);
+}
+function catalogRow(ch,idx,resume=null){
+ const button=document.createElement('button');
+ button.className='chapter-card story-row';button.dataset.chapter=ch.title;
+ const current=!entranceOnly&&!activeMusicItem&&idx===currentChapterIndex;
+ const cover=document.createElement('img');cover.alt='';cover.width=142;cover.height=80;
+ const file=ch.thumb||ch.bgImage||ch.story[0].bgUrl;
+ if(file){
+    cover.loading='lazy';cover.decoding='async';
+    const fallback=previews[file]||'';
+    if(fallback)cover.style.backgroundImage='url("'+fallback+'")';
+    cover.onerror=()=>{cover.onerror=null;if(fallback)cover.src=fallback;else cover.hidden=true};
+    cover.src=file;button.append(cover);
+ }
+ const copy=document.createElement('span');copy.className='catalog-copy';
+ const head=document.createElement('span');head.className='chapter-card-title';
+ const name=document.createElement('span');name.textContent=ch.title.replace(/^無盡軌跡\s+|^✦\s*/,'');
+ head.append(name);copy.append(head);
+ if(resume){
+    head.prepend(document.createTextNode('繼續閱讀　'));
+    button.classList.add('resume-row');
+ }else if(ch.isNew){
+    const badge=document.createElement('span');badge.className='new-tag';badge.textContent='NEW';head.append(badge);
+ }
+ if(current&&!resume){button.classList.add('active');button.setAttribute('aria-current','true')}
+ const description=document.createElement('span');description.className='summary';
+ description.textContent=resume?'上次讀到第 '+(resume.step+1)+' 段，共 '+ch.story.length+' 段':ch.synopsis||'';
+ if(current)description.textContent='閱讀中　'+(currentStepIndex+1)+' / '+ch.story.length;
+ if(description.textContent)copy.append(description);
+ button.append(copy);
+ button.onclick=()=>{
+    if(!resume&&current){closeChapterModal();return}
+    goChapter(idx,resume?.step||0,resume?'resume':'menu');
+ };
+ if(current&&!resume){
+   const group=document.createElement('div');group.className='restart-group';
+   const restart=document.createElement('button');restart.textContent='從頭重讀';
+   restart.onclick=()=>goChapter(idx,0,'restart');
+   group.append(button,restart);document.getElementById('chapter-list').append(group);
+ }else document.getElementById('chapter-list').append(button);
+}
+function renderStories(){
+ const all=chaptersData.map((ch,idx)=>({ch,idx}));
+ const items=all.filter(({ch})=>tabFor(ch)===currentModalTab);
+ const saved=readPosition();
+ if(entranceOnly&&saved)catalogRow(chaptersData[saved.idx],saved.idx,saved);
+ if(currentModalTab==='echo'){items.forEach(({ch,idx})=>catalogRow(ch,idx));return}
+ const groups=new Map();
+ for(const row of items){
+   const group=row.ch.series||(row.ch.badge==='無盡軌跡'?'無盡軌跡・本傳回顧':'主題進展');
+   if(!groups.has(group))groups.set(group,[]);
+   groups.get(group).push(row);
+ }
+ for(const [name,rows] of groups){
+   catalogHeading(name);
+   rows.sort((a,b)=>(a.ch.order||0)-(b.ch.order||0)).forEach(({ch,idx})=>catalogRow(ch,idx));
+ }
+}
+function showChapterCompleteExit(){
+ const exit=document.getElementById('chapter-complete-exit');
+ const ch=chaptersData[currentChapterIndex];
+ document.getElementById('ending-name').textContent='〈'+ch.title.replace(/^無盡軌跡\s+|^✦\s*/,'')+'〉讀畢';
+ const next=chaptersData.findIndex(c=>c.title===ch.follow);
+ const action=document.getElementById('next-story');action.hidden=next<0;
+ if(next>=0){
+   action.textContent='接著讀　'+chaptersData[next].title.replace(/^無盡軌跡\s+/,'');
+   action.onclick=()=>goChapter(next,0,'chapter_end');
+ }
+ exit.style.display='block';
+ exit.focus({preventScroll:true});
+}
+function hideChapterCompleteExit(){
+ const exit=document.getElementById('chapter-complete-exit');
+ const shown=exit.style.display==='block';exit.style.display='none';
+ if(shown)theatreStage.focus({preventScroll:true});
+}
+function endingLink(eventName){
+ gtag('event',eventName,{source:'vn_complete',item_name:chaptersData[currentChapterIndex].title,item_type:'chapter'});
+}
+
 // 🌟 章節指定配樂對照表（在這裡填：篇章標題 → 曲名與檔案）
     // 曲名要和首頁 playlist 一致；src 是獨立開啟 vn_reader 時用的音檔路徑
     // 範例（拿掉 // 並改成你要的搭配）：
@@ -2894,7 +3150,7 @@ function hideChapterCompleteExit() {
     function updateChapterBgmChip(){
       refreshAudioButton();
       const bgm=chapterBgmForCurrent();
-      if(readerClosed||activeMusicItem||!bgm||!soundEnabled){stopChapterBgm();return}
+      if(entranceOnly||!hasScene||readerClosed||activeMusicItem||!bgm||!soundEnabled){stopChapterBgm();return}
       if(!vnUserInteracted)return;
       if(!vnBgmAudio)vnBgmAudio=new Audio();
       const src=new URL(bgm.src,location.href).href;
@@ -2919,7 +3175,7 @@ function hideChapterCompleteExit() {
     window.addEventListener('pointerdown',interactOnce,{once:true});
     window.addEventListener('keydown',interactOnce,{once:true});
 function trackChapterStart(source) {
-  currentModalTab=({'主題進展':'theme','回聲殘響':'echo','無盡軌跡':'orbit'})[chaptersData[currentChapterIndex].badge] || 'theme';
+  currentModalTab=tabFor(chaptersData[currentChapterIndex]);
   hideChapterCompleteExit();
   updateChapterBgmChip();
   const ch = chaptersData[currentChapterIndex];
@@ -3293,15 +3549,6 @@ function finishTyping(){
       document.getElementById('log-modal').style.display = 'none';
     }
 
-    // 切換選單分類標籤（theme: 主題進展 | flame: 荒野焰嵐 | echo: 回聲殘響）
-    function switchChapterTab(tabName) {
-      currentModalTab = tabName;
-      document.querySelectorAll('.modal-tab-btn').forEach(btn => btn.classList.remove('active'));
-      const activeBtn = document.getElementById(`tab-btn-${tabName}`);
-      if (activeBtn) activeBtn.classList.add('active');
-      renderChapterModalContent();
-    }
-
     // 渲染篇章選單內容
     function renderChapterModalContent() {
       const listEl = document.getElementById('chapter-list');
@@ -3335,7 +3582,7 @@ function finishTyping(){
             const sc = document.createElement('div');
             sc.className = 'shorts-card';
             sc.innerHTML = `<div class="shorts-thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${vid}/hqdefault.jpg" alt=""><span class="shorts-badge">Shorts</span></div><div class="shorts-title">${item.title}</div>`;
-            sc.onclick = (e) => { e.stopPropagation(); closeChapterModal(); launchFlameMusicMode(item); };
+            sc.onclick = (e) => { e.stopPropagation(); goSong(item); };
             shortsWrap.appendChild(sc);
             return;
           }
@@ -3344,80 +3591,25 @@ function finishTyping(){
           card.innerHTML = `
             <div>
               <div class="chapter-card-title">${item.title}</div>
-              <div style="font-size:0.75rem; color:#d6cbbe; margin-top:3px;">${item.desc}</div>
+              <div style="font-size:.92rem;color:var(--dim);margin-top:4px;">${item.desc}</div>
             </div>
-            <div class="chapter-card-badge">▶ 播放</div>
+            <div class="chapter-card-badge">播放</div>
           `;
           card.onclick = (e) => {
             e.stopPropagation();
-            closeChapterModal();
-            launchFlameMusicMode(item);
+            goSong(item);
           };
           listEl.appendChild(card);
         });
         if (hasShorts) listEl.appendChild(shortsWrap);
       } else {
-        // --- 主題進展 / 無盡軌跡 / 回聲殘響 篇章列表 ---
-        const tabBadgeMap = {
-          theme: '主題進展',
-          orbit: '無盡軌跡',
-          echo: '回聲殘響'
-        };
-        const targetBadge = tabBadgeMap[currentModalTab] || '主題進展';
-        
-        chaptersData.forEach((ch, idx) => {
-          if (ch.badge === targetBadge) {
-            const card = document.createElement('div');
-            card.className = `chapter-card ${idx === currentChapterIndex ? 'active' : ''}`;
-            card.innerHTML = `
-              <div class="chapter-card-title">${ch.title}</div>
-              <div class="chapter-card-badge">${ch.badge}</div>
-            `;
-            card.onclick = (e) => {
-              e.stopPropagation();
-              closeMusicStagePanel(); // 點擊文字篇章時，確保退出音樂面板模式
-              currentChapterIndex = idx;
-              currentStepIndex = 0;
-              preloadChapterBackgrounds(idx); // 🌟【新增】點開該篇立刻預載背景圖
-              closeChapterModal();
-              trackChapterStart('menu');
-              renderStep();
-            };
-            listEl.appendChild(card);
-          }
-        });
+        renderStories();
       }
-      listEl.querySelectorAll('.chapter-card,.shorts-card').forEach(el=>{
+      listEl.querySelectorAll('div.chapter-card,.shorts-card').forEach(el=>{
         el.setAttribute('role','button');el.tabIndex=0;
         el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();el.click()}});
       });
       listEl.scrollTop=0;
-    }
-
-    // 開啟篇章選單彈窗（保留上次開啟的分頁按鈕狀態）
-    function openChapterModal() {
-      if(!menuVisited){
-        menuVisited=true;
-        coverQueue=[...new Set([...coverQueue,...chaptersData.map(c=>c.story[0]?.bgUrl).filter(Boolean)])];fillQueue();
-      }
-      if (isAuto) stopAuto();
-
-      // 如果是第一次開啟且未記錄過分頁，才根據當前篇章設定初始分頁
-      if (!currentModalTab) {
-        const curBadge = chaptersData[currentChapterIndex] ? chaptersData[currentChapterIndex].badge : '主題進展';
-        if (curBadge === '主題進展') currentModalTab = 'theme';
-        else if (curBadge === '無盡軌跡') currentModalTab = 'orbit';
-        else currentModalTab = 'echo';
-      }
-
-      // 直接切換並渲染上次使用者停留的分頁（theme / flame / echo）
-      switchChapterTab(currentModalTab);
-      document.getElementById('chapter-modal').style.display = 'flex';
-    }
-
-    // 關閉篇章選單彈窗
-    function closeChapterModal() {
-      document.getElementById('chapter-modal').style.display = 'none';
     }
 
     // 啟動荒野焰嵐音樂模式（隱藏對話框、切換背景為 tempest.webp、開啟 YouTube 與歌詞判定、重置捲軸）
@@ -3517,13 +3709,14 @@ function finishTyping(){
     window.addEventListener('keydown',e=>{
       if(document.body.classList.contains('preparing'))return;
       if(e.key==='Escape'){
-        if(modalUp()){closeChapterModal();closeLogModal()}
+        if(catalog.style.display==='flex')exitCatalog();else if(modalUp())closeLogModal();
         else if(document.getElementById('chapter-complete-exit').style.display==='block')hideChapterCompleteExit();
         else if(document.body.classList.contains('vn-ui-hidden'))toggleVnUI();
-        else if(activeMusicItem){closeMusicStagePanel();renderStep();updateChapterBgmChip()}
+        else if(activeMusicItem){if(hasScene){closeMusicStagePanel();renderStep();updateChapterBgmChip()}else enterCatalog('flame')}
         else if(window.parent!==window)parent.postMessage({type:'CLOSE_READER'},'*');
         return;
       }
+      if(e.target.closest('#chapter-complete-exit') && e.target.closest('a,button'))return;
       if(modalUp()||activeMusicItem||e.metaKey||e.ctrlKey||e.altKey)return;
       if((e.key===' '||e.key==='Enter') && e.target.closest('a,button,[role=button]'))return;
       if(['ArrowRight','Enter',' '].includes(e.key)){e.preventDefault();handleStageClick()}
@@ -3551,7 +3744,12 @@ function finishTyping(){
       }
 
       if(!e.data || e.source!==window.parent)return;
+      if(e.data.type==='ENTER_READER'&&typeof e.data.route==='string'){
+        enterReader(e.data.route);
+        parent.postMessage({type:'ROUTE_READY'},'*');return;
+      }
       if(e.data.type==='VN_USER_INTERACTED'){
+        if(entranceOnly){readerClosed=false;vnUserInteracted=true;return}
         pausedLoading=false;readerClosed=false;fillQueue();vnUserInteracted=true;
         if(document.body.classList.contains('preparing'))return;
         if(!activeMusicItem){
@@ -3560,39 +3758,12 @@ function finishTyping(){
         }
         updateChapterBgmChip();return;
       }
-      if(e.data.type==='SELECT_MUSIC_ID'){
-        const song=flameMusicList.find(it=>it.id===e.data.id);
-        if(song){closeLogModal();closeChapterModal();launchFlameMusicMode(song)}return;
-      }
-      // 2. 接收外部指定切換篇章索引
-      if (e.data.type === 'SELECT_CHAPTER_INDEX') {
-        const idx = e.data.index;
-        if (typeof idx === 'number' && idx >= 0 && idx < chaptersData.length) {
-          closeMusicStagePanel(); // 若當前處於音樂模式，切換篇章時先還原對話框
-          currentChapterIndex = idx;
-          currentStepIndex = 0;
-          preloadChapterBackgrounds(idx); // 🌟【新增】外部切換時同步預載背景圖
-          trackChapterStart('external');
-          renderStep();
-        }
-      }
-
-      if (e.data.type === 'SELECT_CHAPTER_TITLE') {
-        const normTitle = t => String(t || '').replace(/[\s　✦《》]/g, '');
-        const idx = chaptersData.findIndex(c => normTitle(c.title) === normTitle(e.data.title));
-        if (idx >= 0) {
-          closeMusicStagePanel();
-          currentChapterIndex = idx;
-          currentStepIndex = 0;
-          preloadChapterBackgrounds(idx);
-          trackChapterStart('external');
-          renderStep();
-        }
-      }
-
+      if(e.data.type==='SELECT_MUSIC_ID'){enterReader('music:'+e.data.id);return}
+      if(e.data.type==='SELECT_CHAPTER_INDEX'){enterReader(String(e.data.index));return}
+      if(e.data.type==='SELECT_CHAPTER_TITLE'){enterReader(String(e.data.title));return}
       // 3. 接收外部重置 / 關閉指令
       if (e.data.type === 'STOP_FLAME_MUSIC') {
-        pausedLoading=true;readerClosed=true;stopAuto();stopChapterBgm();closeLogModal();closeChapterModal();hideChapterCompleteExit();
+        pausedLoading=true;readerClosed=true;clearInterval(typingTimer);stopAuto();stopChapterBgm();closeLogModal();closeChapterModal();hideChapterCompleteExit();
         document.body.classList.remove('vn-ui-hidden');
         if(activeMusicItem){closeMusicStagePanel();pendingScene='';bgTransitionToken++}
         document.getElementById('dialogue-box').style.display='flex';
@@ -3604,32 +3775,7 @@ function finishTyping(){
       }
     });
 
-// 🌟 重置回預設狀態（荒野焰嵐預設樂曲或預設篇章）
-    function resetToDefaultMode() {
-      stopChapterBgm();
-      // 關閉可能開啟中的選單與 Log 視窗
-      closeChapterModal();
-      closeLogModal();
-      if (isAuto) stopAuto();
-
-      if (defaultMusicItem) {
-        launchFlameMusicMode(defaultMusicItem);
-      } else {
-        closeMusicStagePanel();
-        currentChapterIndex = initialChapterIndex;
-        currentStepIndex = 0;
-        preloadChapterBackgrounds(initialChapterIndex);
-        renderStep();
-      }
-    }
-
-    // 由一般入口續讀。指定篇章、音樂的連結優先。
-    const savedPosition=readPosition();
-    if(savedPosition && vnStartSource==='default' && !defaultMusicItem){
-      currentChapterIndex=savedPosition.idx;currentStepIndex=savedPosition.step;
-      vnStartSource='resume';
-    }
-    preloadChapterBackgrounds(currentChapterIndex,currentStepIndex);
+function resetToDefaultMode(){enterReader('latest','default')}
   </script>
   <script>
     // 每行一個網址。若更換同名原圖，請同步替換該預覽，或移除該行。
@@ -3775,32 +3921,14 @@ function finishTyping(){
   "images/rub_sp.webp": "data:image/webp;base64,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",
   "images/osae_sp.webp": "data:image/webp;base64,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"
 });
-    if(vnDeepLinkMusic||defaultMusicItem){
-      const song=vnDeepLinkMusic||defaultMusicItem;
-      if(savedPosition){currentChapterIndex=savedPosition.idx;currentStepIndex=savedPosition.step;preloadChapterBackgrounds(currentChapterIndex,currentStepIndex)}
-      activeMusicItem=song;renderStep();launchFlameMusicMode(song);
-      vnDeepLinkMusic=null;
-    }else{
-      trackChapterStart(vnStartSource);
-      renderStep();
-    }
-    vnFirstLoad=false;
+    const entryParams=new URLSearchParams(location.search);
+    const via=entryParams.get('view'),chapterParam=entryParams.get('chapter'),musicParam=entryParams.get('music');
+    const explicitRoute=chapterParam||(musicParam?'music:'+musicParam:null);
+    const entryRoute=explicitRoute||({chapters:'@chapters',music:'@music',resume:'@resume'})[via]||'latest';
     document.body.classList.remove('preparing');
+    enterReader(entryRoute,explicitRoute?'deeplink':'default');
+    vnFirstLoad=false;
     if(window.parent!==window)parent.postMessage({type:'READER_READY'},'*');
-
-    // 🌟 焦點自動補正：保證一進頁面或滑鼠滑入時立即接收鍵盤事件
-    window.addEventListener('DOMContentLoaded', () => {
-      window.focus();
-      const stage = document.getElementById('stage');
-      if (stage) {
-        stage.setAttribute('tabindex', '0');
-        stage.focus();
-      }
-    });
-
-    window.addEventListener('mouseenter', () => {
-      window.focus();
-    });
   </script>
 </body>
 </html>
